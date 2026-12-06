@@ -25,11 +25,7 @@ SITE_NAME = "Hasat Özel Eğitim"
 PAIRS = {
     "Main.dc.html": "Deutsch.dc.html",
     "Blog.dc.html": "BlogDe.dc.html",
-    "BlogYazi.dc.html": "BlogYaziDe.dc.html",
     "BlogOtizm.dc.html": "BlogOtizmDe.dc.html",
-    "BlogIkiDil.dc.html": "BlogIkiDilDe.dc.html",
-    "BlogDisleksi.dc.html": "BlogDisleksiDe.dc.html",
-    "BlogRutin.dc.html": "BlogRutinDe.dc.html",
     "BlogRehber.dc.html": "BlogRehberDe.dc.html",
     "HanifeTetik.dc.html": "HanifeTetikDe.dc.html",
     "Kunye.dc.html": "Impressum.dc.html",
@@ -38,11 +34,7 @@ PAIRS = {
 COUNTERPART = {**PAIRS, **{v: k for k, v in PAIRS.items()}}
 # blog articles and their publication dates
 ARTICLE_DATES = {
-    "BlogYazi.dc.html": "2026-10-27", "BlogYaziDe.dc.html": "2026-10-27",
     "BlogOtizm.dc.html": "2026-11-03", "BlogOtizmDe.dc.html": "2026-11-03",
-    "BlogIkiDil.dc.html": "2026-11-03", "BlogIkiDilDe.dc.html": "2026-11-03",
-    "BlogDisleksi.dc.html": "2026-11-03", "BlogDisleksiDe.dc.html": "2026-11-03",
-    "BlogRutin.dc.html": "2026-11-03", "BlogRutinDe.dc.html": "2026-11-03",
     "BlogRehber.dc.html": "2026-12-06", "BlogRehberDe.dc.html": "2026-12-06",
 }
 # articles written in the organisation's voice ("biz"), not by a named author
@@ -57,28 +49,12 @@ PAGES = {
         "Sonderpädagogische Einzelförderung und Elternberatung in Aydın (Türkei) bei Autismus, Lernstörungen und verzögerter Sprachentwicklung – vor Ort, bei Eignung auch online. Mit der Sonderpädagogin Hanife Tetik."),
     "Blog.dc.html": ("blog/index.html", "tr",
         "Otizm, disleksi, iki dillilik ve evde destek üzerine ailelere yol gösteren yazılar."),
-    "BlogYazi.dc.html": ("blog/online-ders-hazirligi.html", "tr",
-        "Online özel eğitim dersinden en iyi verimi almak için evde yapabileceğiniz küçük ama etkili hazırlıklar."),
     "BlogDe.dc.html": ("de/blog/index.html", "de",
         "Beiträge zu Autismus, Legasthenie, Zweisprachigkeit und Förderung zu Hause."),
-    "BlogYaziDe.dc.html": ("de/blog/online-foerderstunde.html", "de",
-        "Kleine, aber wirkungsvolle Vorbereitungen, damit Ihr Kind die Online-Förderstunde bestmöglich nutzen kann."),
     "BlogOtizm.dc.html": ("blog/otizmde-erken-belirtiler.html", "tr",
         "Otizmin erken belirtileri: sosyal iletişim, dil gelişimi ve tekrarlayan davranışlarda nelere dikkat etmeli, endişelendiğinizde kime başvurmalı?"),
-    "BlogIkiDil.dc.html": ("blog/iki-dilli-buyumek.html", "tr",
-        "Yurt dışında yaşayan aileler için: İki dillilik dil gelişimini geciktirmez. Otizmli çocuklarda da evde Türkçe konuşmaya devam etmek için nedenler ve öneriler."),
     "BlogOtizmDe.dc.html": ("de/blog/fruehe-anzeichen-autismus.html", "de",
         "Frühe Anzeichen von Autismus: worauf Eltern bei sozialer Kommunikation, Sprache und wiederholendem Verhalten achten können und an wen sie sich wenden."),
-    "BlogIkiDilDe.dc.html": ("de/blog/zweisprachig-aufwachsen.html", "de",
-        "Zweisprachigkeit verzögert die Sprachentwicklung nicht – auch nicht bei Kindern im Autismus-Spektrum. Warum sich die Familiensprache lohnt und was Sie zu Hause tun können."),
-    "BlogDisleksi.dc.html": ("blog/disleksinin-ilk-isaretleri.html", "tr",
-        "Disleksinin okul öncesi ve okula başlarken görülen ilk işaretleri, iki dilli çocuklarda dikkat edilmesi gerekenler ve Türkiye ile Almanya'da tanı süreci."),
-    "BlogRutin.dc.html": ("blog/gunluk-rutinler.html", "tr",
-        "Öngörülebilir bir gün otizmli çocuklara güven verir. Görsel program, geçişler ve esneklik üzerine evde uygulanabilecek pratik öneriler."),
-    "BlogDisleksiDe.dc.html": ("de/blog/erste-anzeichen-legasthenie.html", "de",
-        "Erste Anzeichen von Legasthenie vor und nach dem Schulstart, Besonderheiten bei zweisprachigen Kindern und der Weg zur Diagnose in Deutschland und der Türkei."),
-    "BlogRutinDe.dc.html": ("de/blog/feste-tagesablaeufe.html", "de",
-        "Ein vorhersehbarer Tag gibt Kindern im Autismus-Spektrum Sicherheit. Praktische Tipps zu visuellen Tagesplänen, Übergängen und Flexibilität."),
     "HanifeTetik.dc.html": ("ekip/hanife-tetik/index.html", "tr",
         "Hanife Tetik, Ankara Üniversitesi Özel Eğitim Bölümü mezunu özel eğitim uzmanı: eğitim, mesleki deneyim ve aldığı eğitimler."),
     "BlogRehber.dc.html": ("blog/otizm-nedir.html", "tr",
@@ -96,31 +72,15 @@ PAGES = {
 # Only these articles exist. Cards for other titles are left out of the home page and
 # the "related" block; on the blog page they are listed under "posts in preparation".
 REAL_TITLES = {
-    "Online özel eğitim dersine evde nasıl hazırlanılır?",
-    "Wie bereite ich mein Kind zu Hause auf die Online-Förderstunde vor?",
     "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler",
-    "Yurt dışında iki dilli büyümek: Evde Türkçe konuşmaya devam etmeli miyim?",
     "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten",
-    "Zweisprachig aufwachsen: Soll ich zu Hause weiter Türkisch sprechen?",
-    "Disleksinin ilk işaretleri: Okula başlarken nelere dikkat etmeli?",
-    "Günlük rutinler çocuğunuza nasıl güven verir?",
-    "Erste Anzeichen von Legasthenie: Worauf Sie zum Schulstart achten sollten",
-    "Wie feste Tagesabläufe Ihrem Kind Sicherheit geben",
     "Otizm nedir? Ailelerin bilmesi gerekenler",
     "Was ist Autismus? Was Eltern wissen sollten",
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
-    "Online özel eğitim dersine evde nasıl hazırlanılır?": "BlogYazi.dc.html",
-    "Wie bereite ich mein Kind zu Hause auf die Online-Förderstunde vor?": "BlogYaziDe.dc.html",
     "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler": "BlogOtizm.dc.html",
-    "Yurt dışında iki dilli büyümek: Evde Türkçe konuşmaya devam etmeli miyim?": "BlogIkiDil.dc.html",
     "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten": "BlogOtizmDe.dc.html",
-    "Zweisprachig aufwachsen: Soll ich zu Hause weiter Türkisch sprechen?": "BlogIkiDilDe.dc.html",
-    "Disleksinin ilk işaretleri: Okula başlarken nelere dikkat etmeli?": "BlogDisleksi.dc.html",
-    "Günlük rutinler çocuğunuza nasıl güven verir?": "BlogRutin.dc.html",
-    "Erste Anzeichen von Legasthenie: Worauf Sie zum Schulstart achten sollten": "BlogDisleksiDe.dc.html",
-    "Wie feste Tagesabläufe Ihrem Kind Sicherheit geben": "BlogRutinDe.dc.html",
 }
 
 # fonts are served from this site (no request to Google's servers)
@@ -167,10 +127,6 @@ POSTS = {
         "suffix": ("yazı", "yazı"),
         "posts": [
             ("Otizm", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
-            ("İki dillilik", "Yurt dışında iki dilli büyümek: Evde Türkçe konuşmaya devam etmeli miyim?", "Pek çok aile, iki dilin çocuğun dil gelişimini yavaşlatacağından endişe ediyor. Araştırmalar ne diyor, evde neler yapabilirsiniz?"),
-            ("Disleksi", "Disleksinin ilk işaretleri: Okula başlarken nelere dikkat etmeli?", "Harfleri karıştırma, yavaş okuma ve sık yazım hataları. Erken fark etmenin çocuğunuza sağlayacağı avantajlar."),
-            ("Aile", "Günlük rutinler çocuğunuza nasıl güven verir?", "Öngörülebilir bir gün, otizmli çocuklar için güvenli bir zemin olabilir. Evde rutin oluşturmanın pratik yolları."),
-            ("Online eğitim", "Online özel eğitim dersine evde nasıl hazırlanılır?", "Sabit bir köşe, düzenli bir saat ve birkaç tanıdık materyal. Online dersten en iyi verimi almak için küçük ama etkili hazırlıklar."),
         ],
     },
     "de": {
@@ -180,10 +136,6 @@ POSTS = {
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
             ("Autismus", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
-            ("Zweisprachigkeit", "Zweisprachig aufwachsen: Soll ich zu Hause weiter Türkisch sprechen?", "Viele Eltern befürchten, dass zwei Sprachen die Sprachentwicklung verlangsamen. Was sagt die Forschung, und was können Sie zu Hause tun?"),
-            ("Legasthenie", "Erste Anzeichen von Legasthenie: Worauf Sie zum Schulstart achten sollten", "Verwechselte Buchstaben, langsames Lesen und häufige Rechtschreibfehler. Warum es sich lohnt, früh hinzuschauen."),
-            ("Familie", "Wie feste Tagesabläufe Ihrem Kind Sicherheit geben", "Ein vorhersehbarer Tag kann für Kinder im Autismus-Spektrum ein sicherer Rahmen sein. Praktische Wege zu festen Routinen zu Hause."),
-            ("Online-Förderung", "Wie bereite ich mein Kind zu Hause auf die Online-Förderstunde vor?", "Ein fester Platz, eine feste Uhrzeit und ein paar vertraute Materialien: kleine, aber wirkungsvolle Vorbereitungen für die Online-Stunde."),
         ],
     },
 }

@@ -154,13 +154,9 @@ a{color:#12312B}a:hover{color:#0B201C}
 class Component extends DCLogic {
   renderVals() {
     var all = [
-      { cat: 'Otizm', title: 'Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler', excerpt: 'Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?' },
-      { cat: 'İki dillilik', title: 'Yurt dışında iki dilli büyümek: Evde Türkçe konuşmaya devam etmeli miyim?', excerpt: 'Pek çok aile, iki dilin çocuğun dil gelişimini yavaşlatacağından endişe ediyor. Araştırmalar ne diyor, evde neler yapabilirsiniz?' },
-      { cat: 'Disleksi', title: 'Disleksinin ilk işaretleri: Okula başlarken nelere dikkat etmeli?', excerpt: 'Harfleri karıştırma, yavaş okuma ve sık yazım hataları. Erken fark etmenin çocuğunuza sağlayacağı avantajlar.' },
-      { cat: 'Aile', title: 'Günlük rutinler çocuğunuza nasıl güven verir?', excerpt: 'Öngörülebilir bir gün, otizmli çocuklar için güvenli bir zemin olabilir. Evde rutin oluşturmanın pratik yolları.' },
-      { cat: 'Online eğitim', title: 'Online özel eğitim dersine evde nasıl hazırlanılır?', excerpt: 'Sabit bir köşe, düzenli bir saat ve birkaç tanıdık materyal. Online dersten en iyi verimi almak için küçük ama etkili hazırlıklar.' }
+      { cat: 'Otizm', title: 'Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler', excerpt: 'Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?' }
     ];
-    var labels = ['Tümü', 'Otizm', 'Disleksi', 'Aile', 'Online eğitim', 'İki dillilik'];
+    var labels = ['Tümü', 'Otizm'];
     var active = (this.state && this.state.cat) || 'Tümü';
     var self = this;
     var posts = active === 'Tümü' ? all : all.filter(function (p) { return p.cat === active; });
