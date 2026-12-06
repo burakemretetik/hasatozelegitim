@@ -28,6 +28,7 @@ PAIRS = {
     "BlogOtizm.dc.html": "BlogOtizmDe.dc.html",
     "BlogRehber.dc.html": "BlogRehberDe.dc.html",
     "BlogEkran.dc.html": "BlogEkranDe.dc.html",
+    "BlogKonusma.dc.html": "BlogKonusmaDe.dc.html",
     "HanifeTetik.dc.html": "HanifeTetikDe.dc.html",
     "Kunye.dc.html": "Impressum.dc.html",
     "Gizlilik.dc.html": "Datenschutz.dc.html",
@@ -38,10 +39,11 @@ ARTICLE_DATES = {
     "BlogRehber.dc.html": "2026-01-15", "BlogRehberDe.dc.html": "2026-01-15",
     "BlogOtizm.dc.html": "2026-02-15", "BlogOtizmDe.dc.html": "2026-02-15",
     "BlogEkran.dc.html": "2026-02-20", "BlogEkranDe.dc.html": "2026-02-20",
+    "BlogKonusma.dc.html": "2026-02-25", "BlogKonusmaDe.dc.html": "2026-02-25",
 }
 # articles written in the organisation's voice ("biz"), not by a named author
 # every article is published under the organisation's name (user decision, 6 Dec 2026)
-ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html", "BlogOtizm.dc.html", "BlogOtizmDe.dc.html"}
+ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html", "BlogOtizm.dc.html", "BlogOtizmDe.dc.html", "BlogKonusma.dc.html", "BlogKonusmaDe.dc.html"}
 HOME_PAGES = {"Main.dc.html", "Deutsch.dc.html"}
 
 # source artboard -> output path, language, description
@@ -68,6 +70,10 @@ PAGES = {
         "Ekran otizme neden olur mu? Araştırmaların gerçekte ne bulduğu, “sanal otizm” kavramı, yaşa göre önerilen ekran süreleri ve otizmli çocuklar için evde uygulanabilir öneriler."),
     "BlogEkranDe.dc.html": ("de/blog/bildschirme-und-autismus.html", "de",
         "Verursachen Bildschirme Autismus? Was Studien tatsächlich zeigen, was „virtueller Autismus“ bedeutet, empfohlene Bildschirmzeiten nach Alter und praktische Tipps für autistische Kinder."),
+    "BlogKonusma.dc.html": ("blog/konusmayan-cocuk.html", "tr",
+        "Konuşmayan otizmli çocuk: Otizmde dil gelişimi, konuşmanın ne zaman geldiğine dair araştırmalar, resim kartları ve diğer alternatif iletişim yolları, evde uygulanabilir öneriler."),
+    "BlogKonusmaDe.dc.html": ("de/blog/kind-spricht-nicht.html", "de",
+        "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus, was Studien über das Sprechenlernen zeigen, Bildkarten und andere Formen der Unterstützten Kommunikation, Tipps für zu Hause."),
     "Kunye.dc.html": ("kunye/index.html", "tr", "Hasat Özel Eğitim künye bilgileri."),
     "Gizlilik.dc.html": ("gizlilik/index.html", "tr", "Hasat Özel Eğitim gizlilik ve kişisel verilerin korunması metni (KVKK ve GDPR)."),
     "HanifeTetikDe.dc.html": ("de/team/hanife-tetik/index.html", "de",
@@ -85,9 +91,13 @@ REAL_TITLES = {
     "Was ist Autismus? Was Eltern wissen sollten",
     "Ekran otizme neden olur mu?",
     "Verursachen Bildschirme Autismus?",
+    "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim",
+    "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation",
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
+    "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim": "BlogKonusma.dc.html",
+    "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation": "BlogKonusmaDe.dc.html",
     "Ekran otizme neden olur mu?": "BlogEkran.dc.html",
     "Verursachen Bildschirme Autismus?": "BlogEkranDe.dc.html",
     "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler": "BlogOtizm.dc.html",
@@ -137,6 +147,7 @@ POSTS = {
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
+            ("Otizm", "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim", "Konuşmayan ya da çok az konuşan otizmli çocuklar nasıl iletişim kurar, konuşma ne zaman gelir ve evde neler yapabilirsiniz?"),
             ("Otizm", "Ekran otizme neden olur mu?", "Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?"),
             ("Otizm", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
         ],
@@ -147,6 +158,7 @@ POSTS = {
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
+            ("Autismus", "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation", "Wie kommunizieren autistische Kinder, die nicht oder kaum sprechen, wann kommt die Sprache und was können Sie zu Hause tun?"),
             ("Autismus", "Verursachen Bildschirme Autismus?", "Was die Forschung sagt, was hinter „virtuellem Autismus“ steckt und was Sie zu Hause tun können."),
             ("Autismus", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
         ],

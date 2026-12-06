@@ -286,6 +286,24 @@
       "title": "Blog · Verursachen Bildschirme Autismus? (DE)",
       "expand": "fill",
       "is_interactive": true
+    },
+    "BlogKonusma.dc.html": {
+      "x": 24400,
+      "y": 0,
+      "w": 1440,
+      "h": 7800,
+      "title": "Blog · Konuşmayan çocuk",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogKonusmaDe.dc.html": {
+      "x": 24400,
+      "y": 7920,
+      "w": 1440,
+      "h": 8600,
+      "title": "Blog · Wenn das Kind nicht spricht (DE)",
+      "expand": "fill",
+      "is_interactive": true
     }
   },
   "order": [
@@ -319,7 +337,9 @@
     "BlogRehberDe.dc.html",
     "IcindekilerOneri.dc.html",
     "BlogEkran.dc.html",
-    "BlogEkranDe.dc.html"
+    "BlogEkranDe.dc.html",
+    "BlogKonusma.dc.html",
+    "BlogKonusmaDe.dc.html"
   ],
   "notes": {},
   "designSystems": []
