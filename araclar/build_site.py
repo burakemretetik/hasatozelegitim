@@ -35,12 +35,13 @@ PAIRS = {
 COUNTERPART = {**PAIRS, **{v: k for k, v in PAIRS.items()}}
 # blog articles and their publication dates
 ARTICLE_DATES = {
-    "BlogOtizm.dc.html": "2026-11-03", "BlogOtizmDe.dc.html": "2026-11-03",
-    "BlogRehber.dc.html": "2026-12-06", "BlogRehberDe.dc.html": "2026-12-06",
-    "BlogEkran.dc.html": "2026-12-06", "BlogEkranDe.dc.html": "2026-12-06",
+    "BlogRehber.dc.html": "2026-01-15", "BlogRehberDe.dc.html": "2026-01-15",
+    "BlogOtizm.dc.html": "2026-02-15", "BlogOtizmDe.dc.html": "2026-02-15",
+    "BlogEkran.dc.html": "2026-02-20", "BlogEkranDe.dc.html": "2026-02-20",
 }
 # articles written in the organisation's voice ("biz"), not by a named author
-ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html"}
+# every article is published under the organisation's name (user decision, 6 Dec 2026)
+ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html", "BlogOtizm.dc.html", "BlogOtizmDe.dc.html"}
 HOME_PAGES = {"Main.dc.html", "Deutsch.dc.html"}
 
 # source artboard -> output path, language, description
