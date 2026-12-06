@@ -155,6 +155,10 @@ document.querySelectorAll('.mob-menu a').forEach(function (a) {
 })();
 </script>"""
 
+# Category filter buttons are hidden until a category system is settled (user decision,
+# 6 Dec 2026). Set to True to show them again; cards keep their category labels.
+SHOW_FILTERS = False
+
 POSTS = {
     "tr": {
         "all": "Tümü",
@@ -162,11 +166,11 @@ POSTS = {
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
-            ("Online eğitim", "Online özel eğitim dersine evde nasıl hazırlanılır?", "Sabit bir köşe, düzenli bir saat ve birkaç tanıdık materyal. Online dersten en iyi verimi almak için küçük ama etkili hazırlıklar."),
             ("Otizm", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
             ("İki dillilik", "Yurt dışında iki dilli büyümek: Evde Türkçe konuşmaya devam etmeli miyim?", "Pek çok aile, iki dilin çocuğun dil gelişimini yavaşlatacağından endişe ediyor. Araştırmalar ne diyor, evde neler yapabilirsiniz?"),
             ("Disleksi", "Disleksinin ilk işaretleri: Okula başlarken nelere dikkat etmeli?", "Harfleri karıştırma, yavaş okuma ve sık yazım hataları. Erken fark etmenin çocuğunuza sağlayacağı avantajlar."),
             ("Aile", "Günlük rutinler çocuğunuza nasıl güven verir?", "Öngörülebilir bir gün, otizmli çocuklar için güvenli bir zemin olabilir. Evde rutin oluşturmanın pratik yolları."),
+            ("Online eğitim", "Online özel eğitim dersine evde nasıl hazırlanılır?", "Sabit bir köşe, düzenli bir saat ve birkaç tanıdık materyal. Online dersten en iyi verimi almak için küçük ama etkili hazırlıklar."),
         ],
     },
     "de": {
@@ -175,11 +179,11 @@ POSTS = {
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
-            ("Online-Förderung", "Wie bereite ich mein Kind zu Hause auf die Online-Förderstunde vor?", "Ein fester Platz, eine feste Uhrzeit und ein paar vertraute Materialien: kleine, aber wirkungsvolle Vorbereitungen für die Online-Stunde."),
             ("Autismus", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
             ("Zweisprachigkeit", "Zweisprachig aufwachsen: Soll ich zu Hause weiter Türkisch sprechen?", "Viele Eltern befürchten, dass zwei Sprachen die Sprachentwicklung verlangsamen. Was sagt die Forschung, und was können Sie zu Hause tun?"),
             ("Legasthenie", "Erste Anzeichen von Legasthenie: Worauf Sie zum Schulstart achten sollten", "Verwechselte Buchstaben, langsames Lesen und häufige Rechtschreibfehler. Warum es sich lohnt, früh hinzuschauen."),
             ("Familie", "Wie feste Tagesabläufe Ihrem Kind Sicherheit geben", "Ein vorhersehbarer Tag kann für Kinder im Autismus-Spektrum ein sicherer Rahmen sein. Praktische Wege zu festen Routinen zu Hause."),
+            ("Online-Förderung", "Wie bereite ich mein Kind zu Hause auf die Online-Förderstunde vor?", "Ein fester Platz, eine feste Uhrzeit und ein paar vertraute Materialien: kleine, aber wirkungsvolle Vorbereitungen für die Online-Stunde."),
         ],
     },
 }
@@ -205,7 +209,7 @@ def build_blog_list(content, lang):
     data = POSTS[lang]
     pat = re.compile(
         r'<div role="group".*?</sc-for>\n</div>\n'
-        r'<p (style="[^"]*")>\{\{ countLabel \}\}</p>\n'
+        r'<p (style="[^"]*")(?: hidden)?>\{\{ countLabel \}\}</p>\n'
         r'(<div style="display: grid[^"]*">)\n'
         r'<sc-for list="\{\{ posts \}\}"[^>]*>\n(.*?)\n</sc-for>\n</div>',
         re.S,
@@ -219,8 +223,8 @@ def build_blog_list(content, lang):
         buttons.append(f'<button type="button" data-filter="{html.escape(c)}" aria-pressed="false" style="{BTN_OFF}">{c}</button>')
 
     published = [p for p in data["posts"] if p[1] in REAL_TITLES]
-    featured = published[0][1] if published else None
-    rest = [p for p in published if p[1] != featured]
+    # no "featured" card any more: the guide card sits on top, every post goes into the grid
+    rest = published
     upcoming = [p for p in data["posts"] if p[1] not in REAL_TITLES]
 
     head, sub = UPCOMING[lang]
@@ -254,6 +258,10 @@ def build_blog_list(content, lang):
         cards.append(card)
 
     n = len(rest)
+    if not SHOW_FILTERS:
+        block = grid_open.replace("margin-top: 20px", "margin-top: 0") + "\n" + "\n".join(cards) + "\n</div>\n" + up_html
+        content = content[:m.start()] + block + content[m.end():]
+        return content, ""
     block = (
         f'<div role="group" aria-label="{data["group"]}" style="display: flex; flex-wrap: wrap; gap: 10px">\n'
         + "\n".join(buttons) + "\n</div>\n"
