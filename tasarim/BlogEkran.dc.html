@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ekran otizme neden olur mu? · Hasat Özel Eğitim</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#F4F6F3}
+a{color:#12312B}a:hover{color:#0B201C}
+.nav-links{display:flex}
+@media (max-width: 880px){.nav-links{display:none}}
+.site-header{position:relative}
+.mob-menu{display:none}
+.mob-menu summary{list-style:none;cursor:pointer}
+.mob-menu summary::-webkit-details-marker{display:none}
+.mob-menu .ic-close{display:none}
+.mob-menu[open] .ic-open{display:none}
+.mob-menu[open] .ic-close{display:block}
+.mob-panel{position:absolute;left:0;right:0;top:100%;z-index:30;display:flex;flex-direction:column;padding:4px 24px 12px;background:#F4F6F3;border-bottom:1px solid #C9D3CE;box-shadow:0 16px 24px rgba(18,49,43,0.08)}
+.mob-panel a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid #D9E0DC;font-size:18px;font-weight:500;text-decoration:none}
+.mob-panel a:last-child{border-bottom:0}
+@media (max-width: 880px){.mob-menu{display:block}.hdr-right{gap:10px!important}}
+/* ft */.ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}.ft a:hover{color:#F4F6F3!important}.ft-mob{display:none}@media (max-width: 880px){.ft-desk{display:none}.ft-mob{display:block}}/* /ft */
+/* rh */
+.rh-grid{max-width:808px;margin:0 auto;padding:0 24px}
+.rh-body .rh-toc{margin:8px 0 8px;padding:24px 28px 12px;border-radius:20px;background:#E3ECE7}
+.rh-toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:12px}
+.rh-toc-head b{font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#12312B}
+.rh-toc-head span{font-size:14px;color:#3E5650}
+.rh-body .rh-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:0;counter-reset:rh}
+.rh-toc li{counter-increment:rh}
+.rh-toc a{display:flex;gap:12px;height:100%;box-sizing:border-box;padding:12px 0;border-top:1px solid #C9D3CE;color:#12312B;text-decoration:none;font-size:16px;line-height:1.35}
+.rh-toc a::before{content:counter(rh, decimal-leading-zero);flex:0 0 20px;font-size:13px;font-weight:600;color:{{accent}};padding-top:2px}
+.rh-toc a:hover span{text-decoration:underline;text-underline-offset:3px}
+@media (max-width: 860px){.rh-body .rh-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width: 560px){.rh-body .rh-toc{padding:18px 18px 6px;border-radius:18px}.rh-body .rh-toc ol{grid-template-columns:1fr}.rh-toc a{padding:10px 0;font-size:15px}}
+.rh-body{font-size:clamp(17px,1.3vw,19px);line-height:1.7}
+.rh-body p{margin:0 0 22px}
+.rh-body ul,.rh-body ol{margin:0 0 24px;padding:0 0 0 22px;display:flex;flex-direction:column;gap:10px}
+.rh-body h3{margin:32px 0 10px;font-family: 'Bricolage Grotesque', sans-serif;font-weight:600;font-size:clamp(18px,1.6vw,21px);line-height:1.3}
+.rh-sec{scroll-margin-top:20px;padding-top:28px}
+.rh-sec h2{margin:0 0 16px;font-family: 'Bricolage Grotesque', sans-serif;font-weight:600;font-size:clamp(22px,2.3vw,30px);line-height:1.22;letter-spacing:-0.01em}
+.rh-sec h2 span{display:block;margin-bottom:6px;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:0.08em;color:#8A9C96}
+.rh-kisa{margin:0 0 24px;padding:18px 22px;border-radius:16px;background:#E3ECE7;border-left:4px solid {{accent}}}
+.rh-kisa b{display:block;margin-bottom:4px;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#3E5650}
+.rh-kisa p{margin:0!important;font-size:clamp(16px,1.25vw,18px);line-height:1.6}
+.rh-src{margin:48px 0 0;padding-top:20px;border-top:1px solid #D9E0DC;font-size:15px;line-height:1.6;color:#3E5650}
+.rh-src ul{margin:8px 0 0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px}
+.rh-src a{color:#3E5650}
+@media (max-width: 640px){.rh-card-toc{display:none}}
+.rh-body table{width:100%;margin:8px 0 24px;border-collapse:collapse;font-size:15px;line-height:1.45}
+.rh-body th,.rh-body td{padding:10px 12px;border-bottom:1px solid #D9E0DC;text-align:left;vertical-align:top}
+.rh-body thead th{background:#E3ECE7;font-weight:600}
+.rh-body thead th span{font-weight:400;font-size:13px;color:#3E5650}
+.rh-body tbody td:first-child{font-weight:600;white-space:nowrap}
+@media (max-width: 560px){.rh-body table{font-size:14px}.rh-body th,.rh-body td{padding:8px 6px}}
+/* /rh */
+</style>
+</helmet>
+<div id="top" style="width: 100%; background: #F4F6F3; color: #12312B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<header class="site-header" style="border-bottom: 1px solid #D9E0DC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12312B" aria-label="Hasat Özel Eğitim ana sayfa">
+<svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true" style="margin: 0 -6px"><path d="M20 38.5 V13.5" fill="none" stroke="#12312B" stroke-width="1.1" stroke-linecap="round"></path><path transform="translate(20 6.5)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 12.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 12.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 19.4) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 19.4) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 25.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 25.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 650; font-size: 26px; letter-spacing: -0.02em">Hasat</span><span style="margin-top: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.16em; color: #3E5650">ÖZEL EĞİTİM</span></span>
+</a>
+<div class="hdr-right" style="display: flex; align-items: center; gap: 28px">
+<nav class="nav-links" aria-label="Ana menü" style="gap: 28px; font-size: 15px; font-weight: 500">
+<a href="Main.dc.html" style="text-decoration: none">Ana sayfa</a>
+<a href="Blog.dc.html" style="text-decoration: none; box-shadow: inset 0 -2px 0 #12312B">Blog</a>
+</nav>
+<div style="display: flex; border: 1px solid #C9D3CE; border-radius: 999px; overflow: hidden; font-size: 14px; font-weight: 600" aria-label="Dil seçimi">
+<span style="padding: 11px 15px; background: #12312B; color: #F4F6F3" aria-current="true">TR</span>
+<a href="BlogEkranDe.dc.html" style="padding: 11px 15px; text-decoration: none; color: #12312B" lang="de">DE</a>
+</div>
+<details class="mob-menu">
+<summary aria-label="Menüyü aç" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; box-sizing: border-box; border: 1px solid #C9D3CE; border-radius: 999px"><svg class="ic-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12312B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="ic-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12312B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<nav class="mob-panel" aria-label="Menü">
+<a href="Main.dc.html">Ana sayfa</a>
+<a href="Main.dc.html#hakkimizda">Hakkımızda</a>
+<a href="Main.dc.html#sss">SSS</a>
+<a href="Blog.dc.html">Blog</a>
+<a href="Main.dc.html#iletisim">İletişim</a>
+</nav>
+</details>
+</div>
+</div>
+</header>
+
+<article>
+<div class="rh-grid">
+<header style="padding: clamp(48px, 6vw, 88px) 0 0">
+<nav aria-label="Konum" style="display: flex; gap: 8px; font-size: 15px; color: #3E5650">
+<a href="Blog.dc.html" style="display: inline-block; padding: 10px 0; margin: -10px 0; text-decoration: none; color: #3E5650">Blog</a><span aria-hidden="true">/</span><span>Otizm</span>
+</nav>
+<h1 style="margin: 20px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 650; font-size: clamp(30px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.03em">Ekran otizme neden olur mu?</h1>
+<p style="margin: 20px 0 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; color: #3E5650">Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?</p>
+<div style="display: flex; align-items: center; gap: 14px; margin-top: 32px; padding: 20px 0; border-top: 1px solid #D9E0DC; border-bottom: 1px solid #D9E0DC">
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #12312B; display: flex; align-items: center; justify-content: center" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 38.5 V13.5" fill="none" stroke="#F4F6F3" stroke-width="1.6" stroke-linecap="round"></path><path transform="translate(20 6.5) rotate(0)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 12.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 12.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 19.4) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 19.4) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 25.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 25.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path></svg></div>
+<div style="font-size: 15px; line-height: 1.4">
+<div style="font-weight: 600">Hasat Özel Eğitim</div>
+<div style="color: #3E5650">6 Aralık 2026 · 7 dk okuma</div>
+</div>
+</div>
+</header>
+<div class="rh-body" style="padding: 28px 0 0">
+<p>“Çok erken yaşta telefon verdik, ondan mı oldu?” Otizm tanısı alan ya da gelişimi için endişelenilen çocukların ailelerinden bu soruyu çok sık duyuyoruz. Sorunun arkasında çoğu zaman yoğun bir suçluluk duygusu var. Bu yazıda bilimin bugün ne söylediğini sade bir dille anlatıyor, evde uygulayabileceğiniz önerileri paylaşıyoruz.</p>
+<nav class="rh-toc" aria-label="İçindekiler"><div class="rh-toc-head"><b>Bu yazıda</b><span>10 bölüm · 7 dk okuma</span></div><ol><li><a href="#kisa-cevap"><span>Kısa cevap</span></a></li><li><a href="#neden-soruluyor"><span>Bu soru neden bu kadar çok soruluyor?</span></a></li><li><a href="#arastirmalar"><span>Araştırmalar ne buldu?</span></a></li><li><a href="#iliski-neden-sonuc"><span>İlişki neden neden-sonuç anlamına gelmiyor?</span></a></li><li><a href="#sanal-otizm"><span>“Sanal otizm” ne demek?</span></a></li><li><a href="#ekranin-bedeli"><span>Ekranın gerçek bedeli</span></a></li><li><a href="#oneriler"><span>Hangi yaşta ne kadar ekran?</span></a></li><li><a href="#otizmli-cocuk"><span>Çocuğum otizmli; ekranı ne yapmalıyım?</span></a></li><li><a href="#yurt-disi"><span>Yurt dışında yaşayan aileler için</span></a></li><li><a href="#uzmana-danisma"><span>Ne zaman bir uzmana danışmalı?</span></a></li></ol></nav>
+<section id="kisa-cevap" class="rh-sec" aria-labelledby="kisa-cevap-b">
+<h2 id="kisa-cevap-b"><span>01</span>Kısa cevap</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Bugünkü bilimsel bilgiler ekranın otizme yol açtığını göstermiyor. Yine de küçük çocuklarda ekranı sınırlamak, otizmli olsun olmasın her çocuk için iyidir.</p></div>
+<p>Otizm, beynin gelişme biçimindeki bir farklılıktır. Bu farklılık doğumdan önce başlar ve büyük ölçüde genetik bir temele dayanır. Ayrıntılarını <a href="BlogRehber.dc.html#nedenler">Otizm nedir?</a> rehberimizde anlattık.</p>
+<p>“Ekran otizme neden olur mu?” sorusu aslında iki ayrı soruyu bir araya getiriyor. Birincisi, ekranın otizme yol açıp açmadığı. Bugünkü bilgilerle cevabı “hayır” yönünde. İkincisi, ekranın küçük çocukların gelişimine iyi gelip gelmediği. Bu ayrı bir soru ve cevabı daha net: Küçük yaşta uzun ekran süresi, çocuğun konuşmayı ve iletişimi öğrendiği zamandan çalar.</p>
+</section>
+<section id="neden-soruluyor" class="rh-sec" aria-labelledby="neden-soruluyor-b">
+<h2 id="neden-soruluyor-b"><span>02</span>Bu soru neden bu kadar çok soruluyor?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Son yıllarda hem otizm tanıları hem de çocukların ekran kullanımı arttı. Aynı dönemde artan iki şey kolayca birbirinin nedeni gibi görünebilir.</p></div>
+<p>İnternette “ekran otizmi” ya da “sanal otizm” gibi ifadelerle sık karşılaşılıyor. “Teknoloji otizmi tetikliyor” türünden haber başlıkları da bu inancı güçlendiriyor. Üstelik birçok aile, çocuğunun belirtilerini ilk kez tablet ya da telefonla geçirdiği zamanın arttığı dönemde fark ediyor.</p>
+<p>Ne var ki iki şeyin aynı dönemde artması ya da birlikte görülmesi, birinin diğerine yol açtığını göstermez. Bunu anlamak için araştırmalara daha yakından bakmak gerekiyor.</p>
+</section>
+<section id="arastirmalar" class="rh-sec" aria-labelledby="arastirmalar-b">
+<h2 id="arastirmalar-b"><span>03</span>Araştırmalar ne buldu?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Bazı çalışmalar, bebeklikteki uzun ekran süresiyle sonradan görülen otizm belirtileri arasında bir ilişki buluyor. Ancak bu ilişki zayıf ve tutarsız; neden-sonuç ilişkisini de göstermiyor.</p></div>
+<p>Konuyla ilgili en çok anılan üç araştırma şunlar:</p>
+<ul>
+<li><strong>Japonya'da 84.030 çocukla yapılan çalışma (2022):</strong> Bir yaşında daha uzun süre ekran izleyen erkek çocuklarda, üç yaşında otizm tanısı daha sık bildirilmiş. Kız çocuklarda böyle bir ilişki görülmemiş. Araştırmacılar bazı sınırlılıkların altını kendileri çiziyor: Bilgiler annelerin anket cevaplarına dayanıyor, ekran süresi tam ölçülemiyor ve genetik etkenler yeterince hesaba katılamıyor.</li>
+<li><strong>ABD'de 2.152 çocukla yapılan çalışma (2020):</strong> 12 aylıkken ekran izleyen çocuklarda, iki yaşında otizme benzeyen belirtiler biraz daha fazla görülmüş, ancak otizm riskiyle bir ilişki bulunmamış. Aynı çalışmada ebeveynleriyle her gün oyun oynayan çocuklarda bu belirtiler daha az görülmüş. Bu çalışmada tanı değil, bir tarama testi kullanılmış.</li>
+<li><strong>46 çalışmayı birlikte değerlendiren analiz (2023):</strong> Yarım milyondan fazla katılımcının verisine bakıldığında ilk anda bir ilişki görünüyor. Ama yayımlanmamış olası çalışmalar hesaba katıldığında bu ilişki istatistiksel olarak anlamlı olmaktan çıkıyor. Yazarlar kanıtın niteliğini düşük buluyor ve ilişkinin yönünün bilinmediğini vurguluyor.</li>
+</ul>
+<p>Kısacası araştırmalar bir soru işareti ortaya koyuyor, ama “ekran otizme neden olur” demeye yetecek kanıt sunmuyor.</p>
+</section>
+<section id="iliski-neden-sonuc" class="rh-sec" aria-labelledby="iliski-neden-sonuc-b">
+<h2 id="iliski-neden-sonuc-b"><span>04</span>İlişki neden neden-sonuç anlamına gelmiyor?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>İki şeyin birlikte görülmesi, birinin diğerine yol açtığını göstermez. Ekranla otizm arasındaki ilişkinin başka açıklamaları da var.</p></div>
+<p>Bir örnek verelim: Yağmurlu günlerde hem şemsiye satışları artar hem de kaldırımlar ıslanır. Ama şemsiyeler kaldırımı ıslatmaz; ikisini de yağmur açıklar. Ekran ve otizm arasındaki ilişkide de benzer açıklamalar olabilir:</p>
+<ul>
+<li><strong>Ters yön:</strong> Otizmli çocuklar ekrana daha çok yöneliyor olabilir. Ekran öngörülebilirdir, aynı sahne tekrar tekrar izlenebilir ve çocuktan sosyal bir karşılık beklemez. Japonya'da yapılan başka bir çalışmada, otizme genetik yatkınlığı daha yüksek olan 2–3 yaşındaki çocukların ekran karşısında daha uzun süre geçirdiği görülmüş. Yani çocuğun yatkınlığı, ekran süresini etkiliyor olabilir.</li>
+<li><strong>Ortak etkenler:</strong> Ailenin yorgunluğu, çalışma koşulları ya da evdeki destek gibi etkenler hem ekran süresini hem de çocuğun gelişimini aynı anda etkileyebilir.</li>
+<li><strong>Ölçüm:</strong> Çalışmaların çoğu ebeveynlerin tahminlerine ve tarama testlerine dayanıyor. Tarama testinde dikkat çeken her çocuk otizmli değildir.</li>
+</ul>
+</section>
+<section id="sanal-otizm" class="rh-sec" aria-labelledby="sanal-otizm-b">
+<h2 id="sanal-otizm-b"><span>05</span>“Sanal otizm” ne demek?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>“Sanal otizm” resmî bir tanı değil. Ekranı azaltmak bazı çocuklarda konuşmayı ve etkileşimi destekleyebilir, ama otizmi ortadan kaldırmaz.</p></div>
+<p>“Sanal otizm”, çok küçük yaşta uzun süre ekran izleyen ve konuşması ya da göz teması gecikmiş bazı çocuklar için kullanılan bir ifade. Bu ifadeyi kullananlar, ekran azaltılıp çocukla daha fazla etkileşim kurulduğunda belirtilerin hafiflediğini anlatıyor.</p>
+<p>Bu gözlemler ciddiye alınmaya değer, ama dayandıkları kanıt henüz sınırlı. Çoğu tek tek vakaların anlatımı ya da çok küçük çalışmalar. Örneğin ABD'de dokuz çocukla yapılan bir ön çalışmada, ekran süresi azaltılıp ebeveynler çocuklarıyla daha fazla etkileşime yönlendirildiğinde altı ay içinde belirtilerin azaldığı bildirilmiş. Dokuz çocukla genel bir sonuca varmak ise mümkün değil.</p>
+<p>Burada iki şeye dikkat etmek gerekiyor:</p>
+<ul>
+<li>Otizmli bir çocuğun ailesi “ekranı kesersek geçer” diye beklerse, tanı ve eğitim değerli aylar boyunca gecikebilir.</li>
+<li>Bu düşünce, aileleri hak etmedikleri bir suçluluk duygusuna da sürükleyebilir.</li>
+</ul>
+<p>Bu yüzden önerimiz açık: Çocuğunuzun gelişimiyle ilgili bir endişeniz varsa ekranı azaltın <strong>ve</strong> bir uzmana danışın. Bunlar birbirinin alternatifi değil, birlikte yapılması gereken iki adım.</p>
+</section>
+<section id="ekranin-bedeli" class="rh-sec" aria-labelledby="ekranin-bedeli-b">
+<h2 id="ekranin-bedeli-b"><span>06</span>Ekranın gerçek bedeli</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Küçük çocuklar dili ve iletişimi insanlarla etkileşim içinde öğrenir. Ekranın asıl sorunu, bu etkileşime ayrılacak zamanı azaltmasıdır.</p></div>
+<p>Ekran kendi başına otizme yol açmasa da küçük çocukların gelişimi için bir bedeli var. Bu bedel çoğu zaman ekranda ne olduğundan çok, ekran açıkken neyin olmadığıyla ilgili: karşılıklı konuşma, birlikte oyun, bakışmalar, işaret etmeler, hareket.</p>
+<ul>
+<li><strong>İki yaşından önce ekrandan öğrenme çok sınırlıdır.</strong> Küçük çocuklar eğitici içeriklerden yeni kelimeleri ancak bir yetişkin yanlarında oturup gördüklerini onlarla konuştuğunda öğrenebiliyor.</li>
+<li><strong>Oyun koruyucu bir etki gösteriyor.</strong> Yukarıda andığımız ABD çalışmasında ebeveynleriyle her gün oyun oynayan çocuklarda otizme benzeyen belirtiler daha az görülmüştü.</li>
+<li><strong>Uyku da hesaba katılmalı.</strong> AAP, yatmadan en az bir saat önce ekranın kapatılmasını öneriyor. Yemek sırasında da ekran açık olmamalı.</li>
+</ul>
+</section>
+<section id="oneriler" class="rh-sec" aria-labelledby="oneriler-b">
+<h2 id="oneriler-b"><span>07</span>Hangi yaşta ne kadar ekran?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Kurumların önerileri birbirine yakın: Üç yaşına kadar ekran ya hiç olmamalı ya da çok az olmalı. Okul öncesi dönemde de süre kısa tutulmalı ve çocuk ekran başında yalnız bırakılmamalı.</p></div>
+<table>
+<thead><tr><th>Yaş</th><th>Türkiye<br><span>Aile ve Sosyal Hizmetler Bakanlığı</span></th><th>Almanya<br><span>Ulusal yönerge (2023)</span></th><th>Dünya Sağlık Örgütü</th></tr></thead>
+<tbody>
+<tr><td>0–1 yaş</td><td>Ekran yok</td><td>Ekran yok</td><td>Ekran yok</td></tr>
+<tr><td>1–2 yaş</td><td>Ekran yok</td><td>Ekran yok</td><td>1 yaşında önerilmez; 2 yaşında en fazla 1 saat, ne kadar az o kadar iyi</td></tr>
+<tr><td>3 yaş</td><td>Günde en fazla 30 dakika</td><td>Günde en fazla 30 dakika, her gün değil</td><td>Günde en fazla 1 saat</td></tr>
+<tr><td>4–5 yaş</td><td>4 yaşında 40, 5 yaşında 50 dakika</td><td>Günde en fazla 30 dakika, her gün değil (6 yaşa kadar)</td><td>4 yaşına kadar günde en fazla 1 saat</td></tr>
+</tbody>
+</table>
+<p>Türkiye'deki öneriye göre 6 yaşında süre günde en fazla 60 dakika. Amerikan Pediatri Akademisi (AAP) de benzer bir çizgide: 18 aydan küçük çocuklar için görüntülü görüşme dışında ekran önermiyor. 18–24 ay arasında dikkatle seçilmiş içeriği bir yetişkinle birlikte izlemeyi, 2–5 yaş arasında ise günde en fazla bir saat ve yine birlikte izlemeyi öneriyor.</p>
+<p>Ortak noktalar şunlar: Yemek sırasında, yatmadan önce ve çocuk odasında ekran olmaması, çocuğun ekran başında yalnız bırakılmaması ve anne-babanın kendi ekran kullanımıyla örnek olması.</p>
+</section>
+<section id="otizmli-cocuk" class="rh-sec" aria-labelledby="otizmli-cocuk-b">
+<h2 id="otizmli-cocuk-b"><span>08</span>Çocuğum otizmli; ekranı ne yapmalıyım?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Suçluluk duymanıza gerek yok. Amaç ekranı bir anda yasaklamak değil, ekranın kapladığı yeri adım adım oyun ve etkileşimle doldurmaktır.</p></div>
+<p>Otizmli çocukların birçoğu ekrana çok güçlü bir ilgi duyar. Ekran, yorgun bir anne-baba için de birkaç dakikalık bir nefes alma fırsatı olabilir. Bunu anlıyoruz. Ekranı bir günde tamamen kaldırmak ise çoğu zaman yoğun krizlere yol açar ve kalıcı olmaz. Adım adım ilerlemek daha gerçekçi:</p>
+<ol>
+<li><strong>Ekran zamanını görünür kılın.</strong> Günün programında ekranın ne zaman başlayıp bittiğini resimlerle gösterin. Bir kum saati ya da zamanlayıcı, sürenin bitişini çocuk için öngörülebilir hale getirir.</li>
+<li><strong>Bitişi önceden haber verin.</strong> “İki dakika sonra kapanacak” deyin, ardından çocuğunuzun sevdiği bir etkinliğe geçin. Geçişler önceden bilindiğinde daha kolay olur.</li>
+<li><strong>Süreyi yavaş yavaş azaltın.</strong> Önce en kolay vazgeçilecek zamanlardan başlayın: yemek, yatmadan önceki saat, arabada kısa yollar.</li>
+<li><strong>Birlikte izleyin.</strong> Videoyu durdurun, gördüklerini adlandırın, sevdiği sahneyi sonra oyuncaklarla birlikte canlandırın. Böylece ekran, etkileşime bir köprü olur.</li>
+<li><strong>Sakinleşmenin başka yollarını bulun.</strong> Ekran tek sakinleşme aracı olmasın. Sakin bir köşe, sevdiği bir dokunuş ya da hareket de işe yarayabilir. <a href="BlogRehber.dc.html#duyusal-farkliliklar">Duyusal farklılıklar</a> bölümümüzde bunun için öneriler bulabilirsiniz.</li>
+</ol>
+<p>Ekran her zaman düşman da değil. Bazı becerileri öğretmek için kısa videolar örnek olarak kullanılabilir; bu yöntemin adı video model ile öğretimdir. Önemli olan ekranın amacının ve süresinin belli olması.</p>
+</section>
+<section id="yurt-disi" class="rh-sec" aria-labelledby="yurt-disi-b">
+<h2 id="yurt-disi-b"><span>09</span>Yurt dışında yaşayan aileler için</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Büyükanne ve büyükbabayla görüntülü görüşmeler değerli bir istisna. Ama çocuğunuz Türkçeyi çizgi filmlerden değil, sizinle konuşarak öğrenir.</p></div>
+<p>Türkiye'den uzakta yaşayan aileler için görüntülü görüşmeler çoğu zaman çocuğun büyükanne ve büyükbabasıyla tek bağı. AAP de görüntülü görüşmeyi önerilerinde istisna olarak tutuyor, çünkü karşıda gerçek ve karşılık veren bir insan var. Görüşmeleri kısa ve düzenli tutmak, ekran başında çocuğun yanında olmak ve karşı taraftan şarkı söylemesini, oyuncak göstermesini ya da çocuğa sorular sormasını istemek bu zamanı daha değerli hale getirir.</p>
+<p>Yurt dışında sık duyduğumuz bir düşünce de şu: “Türkçe çizgi film izlesin, Türkçesi gelişsin.” Küçük çocuklar dili ekrandan değil, büyük ölçüde onlarla konuşan, onlara cevap veren insanlardan öğrenir. Evde Türkçe konuşmak, birlikte Türkçe şarkı söylemek ve kitap okumak, çizgi filmden çok daha fazlasını sağlar.</p>
+</section>
+<section id="uzmana-danisma" class="rh-sec" aria-labelledby="uzmana-danisma-b">
+<h2 id="uzmana-danisma-b"><span>10</span>Ne zaman bir uzmana danışmalı?</h2>
+<div class="rh-kisa"><b>Kısaca</b><p>Ekranı azalttığınız hâlde konuşma ya da iletişimle ilgili endişeniz sürüyorsa beklemeyin. Erken başlanan destek fark yaratır.</p></div>
+<p>Çocuğunuz adıyla seslenildiğinde dönmüyorsa, işaret etmiyorsa, yaşıtlarına göre az konuşuyorsa ya da kazandığı becerileri kaybediyorsa, ekran süresini azaltmakla birlikte çocuğunuzun doktoruna da başvurun. Hangi işaretlere dikkat etmeniz gerektiğini ve Türkiye ile Almanya'da kime başvurabileceğinizi <a href="BlogOtizm.dc.html">Otizmde erken belirtiler</a> yazımızda anlattık.</p>
+<p>Ekran konusundaki sorularınızı ve çocuğunuza özgü durumu ön görüşmede birlikte konuşabiliriz.</p>
+</section>
+<div class="rh-src"><strong style="color: #12312B">Kaynaklar</strong><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/35099540/">Kushima ve ark. (2022). Screen time at 1 year of age and autism spectrum disorder at 3 years of age: The Japan Environment and Children&#x27;s Study. JAMA Pediatrics</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/32310265/">Heffler ve ark. (2020). Early-life social and digital media experiences and autism spectrum disorder-like symptoms. JAMA Pediatrics</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10709772/">Ophir ve ark. (2023). Screen time and autism spectrum disorder: A systematic review and meta-analysis. JAMA Network Open</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37574599/">Takahashi ve ark. (2023). The association between screen time and genetic risks for neurodevelopmental disorders in children. Psychiatry Research</a></li><li><a href="https://newsblog.drexel.edu/2022/10/24/could-reducing-screen-time-among-young-autism-patients-reduce-symptoms/">Drexel University (2022). Could reducing screen time among young autism patients reduce symptoms? (Heffler ve ark., Pediatrics International, ön çalışma)</a></li><li><a href="https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/early-childhood-screen-time-brain-development-and-autism/">Amerikan Pediatri Akademisi (AAP): Does screen use contribute to autism symptoms in young children?</a></li><li><a href="https://www.health.harvard.edu/blog/new-expert-recommendations-on-media-use-and-children-2016102510564">Harvard Health: AAP&#x27;nin küçük çocuklar için medya kullanımı önerileri</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5836000/table/children-05-00031-t001">AAP&#x27;nin 0–5 yaş günlük ekran önerileri (tablo; Children, 2018)</a></li><li><a href="https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more">Dünya Sağlık Örgütü (2019): 5 yaş altı çocuklar için fiziksel aktivite, hareketsiz davranış ve uyku önerileri</a></li><li><a href="https://www.aile.gov.tr/ankara/haberler/bakanliktan-ebeveynlere-dijital-uygulamalarda-ekran-suresi-uyarisi/">T.C. Aile ve Sosyal Hizmetler Bakanlığı (2026): Bakanlıktan ebeveynlere dijital uygulamalarda “ekran süresi” uyarısı</a></li><li><a href="https://register.awmf.org/assets/guidelines/027-075l_S2k_Praevention-dysregulierten-Bildschirmmediengebrauchs-Kinder-Jugendliche_2023-09-verlaengert.pdf">AWMF S2k yönergesi (2023): Prävention dysregulierten Bildschirmmediengebrauchs in Kindheit und Jugend</a></li><li><a href="https://www.aerztezeitung.de/Medizin/Neue-S2k-Leitlinie-Die-Kleinsten-sollten-bildschirmfrei-bleiben-443093.html">Ärzte Zeitung: Neue S2k-Leitlinie – Die Kleinsten sollten bildschirmfrei bleiben</a></li></ul></div>
+</div>
+</div>
+
+<div style="max-width: 760px; margin: 0 auto; padding: 48px 24px 0">
+<div style="padding: clamp(28px, 4vw, 40px); border-radius: 24px; background: #12312B; color: #F4F6F3; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(21px, 2vw, 26px); line-height: 1.2">Sorularınız için</div>
+<p style="margin: 8px 0 0; font-size: 17px; color: #C5D3CE">Bize WhatsApp veya e-posta ile ulaşabilirsiniz.</p>
+</div>
+<a href="https://wa.me/905419713092?text=Merhaba%20Hanife%20Han%C4%B1m.%20%C3%87ocu%C4%9Fum%20i%C3%A7in%20bir%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme%20yapmak%20istiyorum.%20Uygun%20oldu%C4%9Funuz%20bir%20zaman%C4%B1%20%C3%B6%C4%9Frenebilir%20miyim%3F" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: {{accent}}; color: #12312B; font-weight: 600; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12312B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>WhatsApp ile yazın</a>
+</div>
+</div>
+</article>
+
+<section aria-labelledby="ilgili" style="padding: clamp(64px, 8vw, 104px) 24px">
+<div style="max-width: 1200px; margin: 0 auto">
+<h2 id="ilgili" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -0.02em">Bunlar da ilginizi çekebilir</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; margin-top: 28px">
+<a href="BlogRehber.dc.html" style="display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: #FFFFFF; border: 1px solid #B7C6BF; color: #12312B; text-decoration: none">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #D6E2DB; font-size: 13px; font-weight: 600">Temel Rehber</span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.25">Otizm nedir? Ailelerin bilmesi gerekenler</h3>
+<span style="font-size: 15px; font-weight: 600">Rehberi oku →</span>
+</a>
+<a href="BlogOtizm.dc.html" style="display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: #FFFFFF; border: 1px solid #B7C6BF; color: #12312B; text-decoration: none">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #D6E2DB; font-size: 13px; font-weight: 600">Otizm</span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.25">Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler</h3>
+<span style="font-size: 15px; font-weight: 600">Yazıyı oku →</span>
+</a>
+</div>
+</div>
+</section>
+
+<footer class="ft" style="background: #12312B; color: #C5D3CE">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 72px) 24px 28px; font-size: 15px">
+<div class="ft-desk">
+<div class="ft-grid">
+<div class="ft-brand">
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #F4F6F3" aria-label="Hasat Özel Eğitim ana sayfa"><svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true" style="margin: 0 -6px"><path d="M20 38.5 V13.5" fill="none" stroke="#F4F6F3" stroke-width="1.1" stroke-linecap="round"></path><path transform="translate(20 6.5)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 12.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 12.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 19.4) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 19.4) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 25.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 25.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 650; font-size: 26px; letter-spacing: -0.02em">Hasat</span><span style="margin-top: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.16em; color: #B9C9C3">ÖZEL EĞİTİM</span></span></a>
+<p style="margin: 20px 0 0; max-width: 320px; line-height: 1.6">Hasat, sabrın ve istikrarlı çalışmanın sonucudur.</p>
+<p style="margin: 8px 0 0">Efeler, Aydın, Türkiye</p>
+</div>
+<nav aria-label="Alt menü"><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B9C9C3">Sayfalar</p><ul style="list-style: none; margin: 0; padding: 0"><li><a href="Main.dc.html" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">Ana sayfa</a></li><li><a href="Main.dc.html#hakkimizda" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">Hakkımızda</a></li><li><a href="Main.dc.html#sss" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">SSS</a></li><li><a href="Blog.dc.html" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">Blog</a></li><li><a href="Main.dc.html#iletisim" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">İletişim</a></li></ul></nav>
+<div><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B9C9C3">İletişim</p><ul style="list-style: none; margin: 0; padding: 0">
+<li><a href="https://wa.me/905419713092?text=Merhaba%20Hanife%20Han%C4%B1m.%20%C3%87ocu%C4%9Fum%20i%C3%A7in%20bir%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme%20yapmak%20istiyorum.%20Uygun%20oldu%C4%9Funuz%20bir%20zaman%C4%B1%20%C3%B6%C4%9Frenebilir%20miyim%3F" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">WhatsApp</a></li>
+<li><a href="mailto:hasatozelegitim@gmail.com" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">E-posta</a></li>
+<li><a href="tel:+905419713092" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none; white-space: nowrap">+90 541 971 30 92</a></li>
+</ul></div>
+<nav aria-label="Yasal"><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B9C9C3">Yasal</p><ul style="list-style: none; margin: 0; padding: 0"><li><a href="Kunye.dc.html" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">Künye</a></li><li><a href="Gizlilik.dc.html" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none">Gizlilik</a></li></ul></nav>
+</div>
+<div style="margin-top: clamp(40px, 5vw, 56px); padding-top: 20px; border-top: 1px solid rgba(185,201,195,0.22); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #B9C9C3">
+<span>© 2026 Hasat Özel Eğitim</span>
+<a href="#top" style="display: inline-block; padding: 6px 0; color: #C5D3CE; text-decoration: none; color: #B9C9C3">Başa dön ↑</a>
+</div>
+</div>
+<div class="ft-mob"><a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #F4F6F3" aria-label="Hasat Özel Eğitim ana sayfa"><svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true" style="margin: 0 -6px"><path d="M20 38.5 V13.5" fill="none" stroke="#F4F6F3" stroke-width="1.1" stroke-linecap="round"></path><path transform="translate(20 6.5)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 12.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 12.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 19.4) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 19.4) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(16.2 25.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path><path transform="translate(23.8 25.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{{accent}}"></path></svg><span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 650; font-size: 26px; letter-spacing: -0.02em">Hasat</span><span style="margin-top: 4px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.16em; color: #B9C9C3">ÖZEL EĞİTİM</span></span></a><p style="margin: 18px 0 0; font-size: 16px; line-height: 1.6">Hasat, sabrın ve istikrarlı çalışmanın sonucudur.</p><div style="margin-top: 28px"><div style="height: 1px; background: rgba(185,201,195,0.22)"></div></div><nav aria-label="Alt menü" style="display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; padding: 14px 0"><a href="Main.dc.html" style="display: block; padding: 10px 0; font-size: 16px; color: #C5D3CE; text-decoration: none">Ana sayfa</a><a href="Main.dc.html#hakkimizda" style="display: block; padding: 10px 0; font-size: 16px; color: #C5D3CE; text-decoration: none">Hakkımızda</a><a href="Main.dc.html#sss" style="display: block; padding: 10px 0; font-size: 16px; color: #C5D3CE; text-decoration: none">SSS</a><a href="Blog.dc.html" style="display: block; padding: 10px 0; font-size: 16px; color: #C5D3CE; text-decoration: none">Blog</a><a href="Main.dc.html#iletisim" style="display: block; padding: 10px 0; font-size: 16px; color: #C5D3CE; text-decoration: none">İletişim</a></nav><div style="height: 1px; background: rgba(185,201,195,0.22)"></div><div style="padding: 8px 0"><a href="https://wa.me/905419713092?text=Merhaba%20Hanife%20Han%C4%B1m.%20%C3%87ocu%C4%9Fum%20i%C3%A7in%20bir%20%C3%B6n%20g%C3%B6r%C3%BC%C5%9Fme%20yapmak%20istiyorum.%20Uygun%20oldu%C4%9Funuz%20bir%20zaman%C4%B1%20%C3%B6%C4%9Frenebilir%20miyim%3F" style="display: flex; align-items: center; gap: 12px; min-height: 52px; font-size: 16px; color: #F4F6F3; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B9C9C3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>WhatsApp</a><a href="mailto:hasatozelegitim@gmail.com" style="display: flex; align-items: center; gap: 12px; min-height: 52px; font-size: 16px; color: #F4F6F3; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B9C9C3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>hasatozelegitim@gmail.com</a><a href="tel:+905419713092" style="display: flex; align-items: center; gap: 12px; min-height: 52px; font-size: 16px; color: #F4F6F3; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B9C9C3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>+90 541 971 30 92</a></div><div style="height: 1px; background: rgba(185,201,195,0.22)"></div><div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 14px; color: #B9C9C3"><nav aria-label="Yasal"><a href="Kunye.dc.html" style="display: inline-block; padding: 10px 0; color: #B9C9C3; text-decoration: none">Künye</a> · <a href="Gizlilik.dc.html" style="display: inline-block; padding: 10px 0; color: #B9C9C3; text-decoration: none">Gizlilik</a></nav><a href="#top" style="display: inline-block; padding: 10px 0; color: #B9C9C3; text-decoration: none">Başa dön ↑</a></div><p style="margin: 4px 0 0; font-size: 14px; color: #B9C9C3">© 2026 Hasat Özel Eğitim</p></div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E8A33D","options":["#E8A33D","#F08A6C","#7FD1B9","#8EC5F0"]},"$preview":{"width":1440,"height":7000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#E8A33D' };
+  }
+}
+</script>
+</body>
+</html>

@@ -27,6 +27,7 @@ PAIRS = {
     "Blog.dc.html": "BlogDe.dc.html",
     "BlogOtizm.dc.html": "BlogOtizmDe.dc.html",
     "BlogRehber.dc.html": "BlogRehberDe.dc.html",
+    "BlogEkran.dc.html": "BlogEkranDe.dc.html",
     "HanifeTetik.dc.html": "HanifeTetikDe.dc.html",
     "Kunye.dc.html": "Impressum.dc.html",
     "Gizlilik.dc.html": "Datenschutz.dc.html",
@@ -36,9 +37,10 @@ COUNTERPART = {**PAIRS, **{v: k for k, v in PAIRS.items()}}
 ARTICLE_DATES = {
     "BlogOtizm.dc.html": "2026-11-03", "BlogOtizmDe.dc.html": "2026-11-03",
     "BlogRehber.dc.html": "2026-12-06", "BlogRehberDe.dc.html": "2026-12-06",
+    "BlogEkran.dc.html": "2026-12-06", "BlogEkranDe.dc.html": "2026-12-06",
 }
 # articles written in the organisation's voice ("biz"), not by a named author
-ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html"}
+ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html"}
 HOME_PAGES = {"Main.dc.html", "Deutsch.dc.html"}
 
 # source artboard -> output path, language, description
@@ -61,6 +63,10 @@ PAGES = {
         "Otizm nedir? Spektrum, iletişim, tekrarlayıcı davranışlar, duyusal farklılıklar, otizmin nedenleri ve tanı süreci: ailelerin bilmesi gereken temel bilgiler tek sayfada."),
     "BlogRehberDe.dc.html": ("de/blog/was-ist-autismus.html", "de",
         "Was ist Autismus? Spektrum, Kommunikation, wiederholende Verhaltensweisen, Wahrnehmung, Ursachen und Diagnose: die wichtigsten Grundlagen für Eltern auf einer Seite."),
+    "BlogEkran.dc.html": ("blog/ekran-ve-otizm.html", "tr",
+        "Ekran otizme neden olur mu? Araştırmaların gerçekte ne bulduğu, “sanal otizm” kavramı, yaşa göre önerilen ekran süreleri ve otizmli çocuklar için evde uygulanabilir öneriler."),
+    "BlogEkranDe.dc.html": ("de/blog/bildschirme-und-autismus.html", "de",
+        "Verursachen Bildschirme Autismus? Was Studien tatsächlich zeigen, was „virtueller Autismus“ bedeutet, empfohlene Bildschirmzeiten nach Alter und praktische Tipps für autistische Kinder."),
     "Kunye.dc.html": ("kunye/index.html", "tr", "Hasat Özel Eğitim künye bilgileri."),
     "Gizlilik.dc.html": ("gizlilik/index.html", "tr", "Hasat Özel Eğitim gizlilik ve kişisel verilerin korunması metni (KVKK ve GDPR)."),
     "HanifeTetikDe.dc.html": ("de/team/hanife-tetik/index.html", "de",
@@ -76,9 +82,13 @@ REAL_TITLES = {
     "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten",
     "Otizm nedir? Ailelerin bilmesi gerekenler",
     "Was ist Autismus? Was Eltern wissen sollten",
+    "Ekran otizme neden olur mu?",
+    "Verursachen Bildschirme Autismus?",
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
+    "Ekran otizme neden olur mu?": "BlogEkran.dc.html",
+    "Verursachen Bildschirme Autismus?": "BlogEkranDe.dc.html",
     "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler": "BlogOtizm.dc.html",
     "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten": "BlogOtizmDe.dc.html",
 }
@@ -126,6 +136,7 @@ POSTS = {
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
+            ("Otizm", "Ekran otizme neden olur mu?", "Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?"),
             ("Otizm", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
         ],
     },
@@ -135,6 +146,7 @@ POSTS = {
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
+            ("Autismus", "Verursachen Bildschirme Autismus?", "Was die Forschung sagt, was hinter „virtuellem Autismus“ steckt und was Sie zu Hause tun können."),
             ("Autismus", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
         ],
     },
