@@ -18,7 +18,7 @@ ACCENT = "#E8A33D"
 CUSTOM_DOMAIN = None
 DEFAULT_URL = "https://burakemretetik.github.io/hasatozelegitim/"
 SITE_URL = f"https://{CUSTOM_DOMAIN}/" if CUSTOM_DOMAIN else DEFAULT_URL
-LASTMOD = "2026-11-03"
+LASTMOD = "2026-12-06"
 SITE_NAME = "Hasat Özel Eğitim"
 
 # Turkish page -> German counterpart (for hreflang and the sitemap)
@@ -30,6 +30,7 @@ PAIRS = {
     "BlogIkiDil.dc.html": "BlogIkiDilDe.dc.html",
     "BlogDisleksi.dc.html": "BlogDisleksiDe.dc.html",
     "BlogRutin.dc.html": "BlogRutinDe.dc.html",
+    "BlogRehber.dc.html": "BlogRehberDe.dc.html",
     "HanifeTetik.dc.html": "HanifeTetikDe.dc.html",
     "Kunye.dc.html": "Impressum.dc.html",
     "Gizlilik.dc.html": "Datenschutz.dc.html",
@@ -42,7 +43,10 @@ ARTICLE_DATES = {
     "BlogIkiDil.dc.html": "2026-11-03", "BlogIkiDilDe.dc.html": "2026-11-03",
     "BlogDisleksi.dc.html": "2026-11-03", "BlogDisleksiDe.dc.html": "2026-11-03",
     "BlogRutin.dc.html": "2026-11-03", "BlogRutinDe.dc.html": "2026-11-03",
+    "BlogRehber.dc.html": "2026-12-06", "BlogRehberDe.dc.html": "2026-12-06",
 }
+# articles written in the organisation's voice ("biz"), not by a named author
+ORG_AUTHORED = {"BlogRehber.dc.html", "BlogRehberDe.dc.html"}
 HOME_PAGES = {"Main.dc.html", "Deutsch.dc.html"}
 
 # source artboard -> output path, language, description
@@ -77,6 +81,10 @@ PAGES = {
         "Ein vorhersehbarer Tag gibt Kindern im Autismus-Spektrum Sicherheit. Praktische Tipps zu visuellen Tagesplänen, Übergängen und Flexibilität."),
     "HanifeTetik.dc.html": ("ekip/hanife-tetik/index.html", "tr",
         "Hanife Tetik, Ankara Üniversitesi Özel Eğitim Bölümü mezunu özel eğitim uzmanı: eğitim, mesleki deneyim ve aldığı eğitimler."),
+    "BlogRehber.dc.html": ("blog/otizm-nedir.html", "tr",
+        "Otizm nedir? Spektrum, iletişim, tekrarlayıcı davranışlar, duyusal farklılıklar, otizmin nedenleri ve tanı süreci: ailelerin bilmesi gereken temel bilgiler tek sayfada."),
+    "BlogRehberDe.dc.html": ("de/blog/was-ist-autismus.html", "de",
+        "Was ist Autismus? Spektrum, Kommunikation, wiederholende Verhaltensweisen, Wahrnehmung, Ursachen und Diagnose: die wichtigsten Grundlagen für Eltern auf einer Seite."),
     "Kunye.dc.html": ("kunye/index.html", "tr", "Hasat Özel Eğitim künye bilgileri."),
     "Gizlilik.dc.html": ("gizlilik/index.html", "tr", "Hasat Özel Eğitim gizlilik ve kişisel verilerin korunması metni (KVKK ve GDPR)."),
     "HanifeTetikDe.dc.html": ("de/team/hanife-tetik/index.html", "de",
@@ -98,6 +106,8 @@ REAL_TITLES = {
     "Günlük rutinler çocuğunuza nasıl güven verir?",
     "Erste Anzeichen von Legasthenie: Worauf Sie zum Schulstart achten sollten",
     "Wie feste Tagesabläufe Ihrem Kind Sicherheit geben",
+    "Otizm nedir? Ailelerin bilmesi gerekenler",
+    "Was ist Autismus? Was Eltern wissen sollten",
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
@@ -363,8 +373,10 @@ def seo_head(src_name, lang, title, desc):
         graph = [{"@type": "BlogPosting", "headline": title, "description": desc, "inLanguage": lang,
                   "datePublished": ARTICLE_DATES[src_name], "dateModified": ARTICLE_DATES[src_name],
                   "mainEntityOfPage": url, "image": image,
-                  "author": {"@type": "Person", "name": "Hanife Tetik",
-                             "jobTitle": "Özel Eğitim Uzmanı" if lang == "tr" else "Sonderpädagogin"},
+                  "author": ({"@type": "Organization", "@id": SITE_URL + "#organization", "name": SITE_NAME}
+                             if src_name in ORG_AUTHORED else
+                             {"@type": "Person", "name": "Hanife Tetik",
+                              "jobTitle": "Özel Eğitim Uzmanı" if lang == "tr" else "Sonderpädagogin"}),
                   "publisher": {"@type": "Organization", "@id": SITE_URL + "#organization", "name": SITE_NAME,
                                 "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/logo/hasat-profil-fotografi.png"}}}]
     if graph:
