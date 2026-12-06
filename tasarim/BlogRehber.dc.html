@@ -27,23 +27,18 @@ a{color:#12312B}a:hover{color:#0B201C}
 @media (max-width: 880px){.mob-menu{display:block}.hdr-right{gap:10px!important}}
 /* ft */.ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}.ft a:hover{color:#F4F6F3!important}.ft-mob{display:none}@media (max-width: 880px){.ft-desk{display:none}.ft-mob{display:block}}/* /ft */
 /* rh */
-.rh-grid{max-width:1112px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,760px);justify-content:center}
-.rh-side{display:none}
-@media (min-width: 1100px){.rh-grid{grid-template-columns:232px minmax(0,760px);column-gap:72px}.rh-side{display:block;grid-row:1 / span 2}.rh-tocm{display:none}}
-.rh-side{padding-top:clamp(48px,6vw,88px)}
-.rh-side nav{position:sticky;top:28px}
-.rh-toc{list-style:none;margin:0;padding:0;counter-reset:rh}
+.rh-grid{max-width:808px;margin:0 auto;padding:0 24px}
+.rh-body .rh-toc{margin:8px 0 8px;padding:24px 28px 12px;border-radius:20px;background:#E3ECE7}
+.rh-toc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:12px}
+.rh-toc-head b{font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#3E5650}
+.rh-toc-head span{font-size:14px;color:#3E5650}
+.rh-body .rh-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:0;counter-reset:rh}
 .rh-toc li{counter-increment:rh}
-.rh-toc a{display:flex;gap:10px;padding:7px 0;font-size:15px;line-height:1.4;color:#3E5650;text-decoration:none}
-.rh-toc a::before{content:counter(rh, decimal-leading-zero);flex:0 0 20px;font-size:13px;font-weight:600;color:#8A9C96;padding-top:1px}
-.rh-toc a:hover{color:#12312B}
-.rh-tocm{margin-top:24px;border:1px solid #C9D3CE;border-radius:16px;background:#FFFFFF}
-.rh-tocm summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 20px;font-weight:600;font-size:16px}
-.rh-tocm summary::-webkit-details-marker{display:none}
-.rh-tocm summary svg{transition:transform .2s}
-.rh-tocm[open] summary svg{transform:rotate(180deg)}
-.rh-tocm .rh-toc{padding:0 20px 14px;border-top:1px solid #D9E0DC}
-.rh-tocm .rh-toc a{padding:9px 0;font-size:16px}
+.rh-toc a{display:flex;gap:12px;height:100%;box-sizing:border-box;padding:12px 0;border-top:1px solid #C9D3CE;color:#12312B;text-decoration:none;font-size:16px;line-height:1.35}
+.rh-toc a::before{content:counter(rh, decimal-leading-zero);flex:0 0 20px;font-size:13px;font-weight:600;color:#6B807A;padding-top:2px}
+.rh-toc a:hover span{text-decoration:underline;text-underline-offset:3px}
+@media (max-width: 860px){.rh-body .rh-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width: 560px){.rh-body .rh-toc{padding:18px 18px 6px;border-radius:18px}.rh-body .rh-toc ol{grid-template-columns:1fr}.rh-toc a{padding:10px 0;font-size:15px}}
 .rh-body{font-size:clamp(17px,1.3vw,19px);line-height:1.7}
 .rh-body p{margin:0 0 22px}
 .rh-body ul,.rh-body ol{margin:0 0 24px;padding:0 0 0 22px;display:flex;flex-direction:column;gap:10px}
@@ -94,7 +89,6 @@ a{color:#12312B}a:hover{color:#0B201C}
 
 <article>
 <div class="rh-grid">
-<aside class="rh-side" aria-label="İçindekiler"><nav><p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #3E5650">İçindekiler</p><ol class="rh-toc"><li><a href="#otizm-nedir">Otizm nedir?</a></li><li><a href="#spektrum">“Spektrum” ne anlatır?</a></li><li><a href="#iletisim">İletişim ve sosyal etkileşim</a></li><li><a href="#tekrarlayici-davranislar">Tekrarlayıcı davranışlar ve “stimming”</a></li><li><a href="#ilgi-alanlari-ve-rutinler">İlgi alanları, rutinler ve değişim</a></li><li><a href="#duyusal-farkliliklar">Duyusal farklılıklar</a></li><li><a href="#nedenler">Otizme ne sebep olur, ne sebep olmaz?</a></li><li><a href="#tani">Otizm tanısı nasıl konur?</a></li><li><a href="#ne-yapabilirsiniz">Şimdi ne yapabilirsiniz?</a></li></ol></nav></aside>
 <header style="padding: clamp(48px, 6vw, 88px) 0 0">
 <nav aria-label="Konum" style="display: flex; gap: 8px; font-size: 15px; color: #3E5650">
 <a href="Blog.dc.html" style="display: inline-block; padding: 10px 0; margin: -10px 0; text-decoration: none; color: #3E5650">Blog</a><span aria-hidden="true">/</span><span>Rehber</span>
@@ -108,11 +102,11 @@ a{color:#12312B}a:hover{color:#0B201C}
 <div style="color: #3E5650">6 Aralık 2026 · 11 dk okuma</div>
 </div>
 </div>
-<details class="rh-tocm"><summary>İçindekiler<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12312B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><ol class="rh-toc"><li><a href="#otizm-nedir">Otizm nedir?</a></li><li><a href="#spektrum">“Spektrum” ne anlatır?</a></li><li><a href="#iletisim">İletişim ve sosyal etkileşim</a></li><li><a href="#tekrarlayici-davranislar">Tekrarlayıcı davranışlar ve “stimming”</a></li><li><a href="#ilgi-alanlari-ve-rutinler">İlgi alanları, rutinler ve değişim</a></li><li><a href="#duyusal-farkliliklar">Duyusal farklılıklar</a></li><li><a href="#nedenler">Otizme ne sebep olur, ne sebep olmaz?</a></li><li><a href="#tani">Otizm tanısı nasıl konur?</a></li><li><a href="#ne-yapabilirsiniz">Şimdi ne yapabilirsiniz?</a></li></ol></details>
 </header>
 <div class="rh-body" style="padding: 28px 0 0">
 <p>Çocuğunuza otizm tanısı yeni konduysa ya da gelişimiyle ilgili aklınızda soru işaretleri varsa, büyük olasılıkla pek çok soruyla karşı karşıyasınız: Otizm tam olarak nedir, neden olur, çocuğumun geleceği için ne anlama gelir? Bu rehber bu sorulara bir başlangıç noktası sunmak için hazırlandı.</p>
 <p>Her bölümün başındaki <strong>Kısaca</strong> kutusu, o bölümün özetini verir. Vaktiniz azsa yalnızca bu kutuları okuyarak da genel bir fikir edinebilirsiniz.</p>
+<nav class="rh-toc" aria-label="İçindekiler"><div class="rh-toc-head"><b>Bu rehberde</b><span>9 bölüm · 11 dk okuma</span></div><ol><li><a href="#otizm-nedir"><span>Otizm nedir?</span></a></li><li><a href="#spektrum"><span>“Spektrum” ne anlatır?</span></a></li><li><a href="#iletisim"><span>İletişim ve sosyal etkileşim</span></a></li><li><a href="#tekrarlayici-davranislar"><span>Tekrarlayıcı davranışlar ve “stimming”</span></a></li><li><a href="#ilgi-alanlari-ve-rutinler"><span>İlgi alanları, rutinler ve değişim</span></a></li><li><a href="#duyusal-farkliliklar"><span>Duyusal farklılıklar</span></a></li><li><a href="#nedenler"><span>Otizme ne sebep olur, ne sebep olmaz?</span></a></li><li><a href="#tani"><span>Otizm tanısı nasıl konur?</span></a></li><li><a href="#ne-yapabilirsiniz"><span>Şimdi ne yapabilirsiniz?</span></a></li></ol></nav>
 <section id="otizm-nedir" class="rh-sec" aria-labelledby="otizm-nedir-b">
 <h2 id="otizm-nedir-b"><span>01</span>Otizm nedir?</h2>
 <div class="rh-kisa"><b>Kısaca</b><p>Otizm bir hastalık değil; beynin gelişiminde ve bilgiyi işleyişinde ömür boyu süren bir farklılıktır. Otizmli çocuklar dünyayı farklı algılar ve onunla farklı bir biçimde etkileşir.</p></div>
