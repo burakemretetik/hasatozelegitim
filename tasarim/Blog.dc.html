@@ -184,8 +184,8 @@ class Component extends DCLogic {
       cats: labels.map(function (l) {
         return { label: l, active: l === active, inactive: l !== active, pick: function () { self.setState({ cat: l }); } };
       }),
-      posts: showAll ? posts : posts.slice(0, 4),
-      hasMore: !showAll && posts.length > 4,
+      posts: showAll ? posts : posts.slice(0, 6),
+      hasMore: !showAll && posts.length > 6,
       moreLabel: 'Tümünü göster (' + posts.length + ' yazı)',
       showMore: function () { self.setState({ all: true }); },
       countLabel: posts.length + ' yazı'
