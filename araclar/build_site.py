@@ -298,6 +298,8 @@ POSTS = {
 }
 
 BTN_ON = "min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #12312B; background: #12312B; color: #F4F6F3; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer"
+SHOW_FIRST = 4
+BTN_MORE = "min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #12312B; background: #FFFFFF; color: #12312B; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer"
 BTN_OFF = "min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #C9D3CE; background: #FFFFFF; color: #12312B; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer"
 
 FAVICON = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M20 38.5 V14" fill="none" stroke="#12312B" stroke-width="2.2" stroke-linecap="round"/><path transform="translate(20 6.5) rotate(0)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(16.2 12.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(23.8 12.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(16.2 19.4) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(23.8 19.4) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(16.2 25.9) rotate(-32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/><path transform="translate(23.8 25.9) rotate(32)" d="M0 -6 C 2.4 -3, 2.4 3, 0 6 C -2.4 3, -2.4 -3, 0 -6 Z" fill="{ACCENT}"/></svg>
@@ -368,8 +370,21 @@ def build_blog_list(content, lang):
 
     n = len(rest)
     if not SHOW_FILTERS:
-        block = grid_open.replace("margin-top: 20px", "margin-top: 0") + "\n" + "\n".join(cards) + "\n</div>\n" + up_html
+        # first SHOW_FIRST cards visible, the rest behind a "show all" button (user decision, 7 Dec 2026)
+        more_html = ""
+        if n > SHOW_FIRST:
+            cards = cards[:SHOW_FIRST] + [c.replace("<a ", "<a data-more hidden ", 1) for c in cards[SHOW_FIRST:]]
+            label = (f"Tümünü göster ({n} yazı)" if lang == "tr" else f"Alle anzeigen ({n} Beiträge)")
+            more_html = (
+                '<style>[data-more][hidden]{display:none!important}</style>\n'
+                f'<div id="show-all-wrap" style="display: flex; justify-content: center; margin-top: 32px">'
+                f'<button type="button" id="show-all" aria-expanded="false" style="{BTN_MORE}">{label}</button></div>\n'
+                '<script>(function(){var b=document.getElementById("show-all");if(!b)return;b.addEventListener("click",function(){'
+                'var m=document.querySelectorAll("[data-more]");m.forEach(function(e){e.hidden=false;});'
+                'var w=document.getElementById("show-all-wrap");if(w)w.remove();if(m[0])m[0].focus();});})();</script>\n')
+        block = grid_open.replace("margin-top: 20px", "margin-top: 0") + "\n" + "\n".join(cards) + "\n</div>\n" + more_html + up_html
         content = content[:m.start()] + block + content[m.end():]
+        content = re.sub(r'<sc-if value="\{\{ hasMore \}\}".*?</sc-if>\n', "", content, count=1, flags=re.S)
         return content, ""
     block = (
         f'<div role="group" aria-label="{data["group"]}" style="display: flex; flex-wrap: wrap; gap: 10px">\n'

@@ -109,6 +109,11 @@ a{color:#12312B}a:hover{color:#0B201C}
 </a>
 </sc-for>
 </div>
+<sc-if value="{{ hasMore }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; justify-content: center; margin-top: 32px">
+<button type="button" onClick="{{ showMore }}" style="min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #12312B; background: #FFFFFF; color: #12312B; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">{{ moreLabel }}</button>
+</div>
+</sc-if>
 </div>
 </section>
 
@@ -173,12 +178,16 @@ class Component extends DCLogic {
     var active = (this.state && this.state.cat) || 'Tümü';
     var self = this;
     var posts = active === 'Tümü' ? all : all.filter(function (p) { return p.cat === active; });
+    var showAll = !!(this.state && this.state.all);
     return {
       accent: this.props.accent ?? '#E8A33D',
       cats: labels.map(function (l) {
         return { label: l, active: l === active, inactive: l !== active, pick: function () { self.setState({ cat: l }); } };
       }),
-      posts: posts,
+      posts: showAll ? posts : posts.slice(0, 4),
+      hasMore: !showAll && posts.length > 4,
+      moreLabel: 'Tümünü göster (' + posts.length + ' yazı)',
+      showMore: function () { self.setState({ all: true }); },
       countLabel: posts.length + ' yazı'
     };
   }
