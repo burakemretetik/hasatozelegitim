@@ -304,6 +304,204 @@
       "title": "Blog · Wenn das Kind nicht spricht (DE)",
       "expand": "fill",
       "is_interactive": true
+    },
+    "BlogIkiDilli.dc.html": {
+      "x": 26000,
+      "y": 0,
+      "w": 1440,
+      "h": 9093,
+      "title": "Blog · İki dilli büyümek ve otizm: Evde Türkçe mi konuşalım, Almanca mı?",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogIkiDilliDe.dc.html": {
+      "x": 26000,
+      "y": 9213,
+      "w": 1440,
+      "h": 11275,
+      "title": "Blog · Zweisprachig aufwachsen mit Autismus: Zu Hause Türkisch oder Deutsch? (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogKriz.dc.html": {
+      "x": 27600,
+      "y": 0,
+      "w": 1440,
+      "h": 9363,
+      "title": "Blog · Kriz anları: Öfke nöbeti mi, duyusal yüklenme mi?",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogKrizDe.dc.html": {
+      "x": 27600,
+      "y": 9483,
+      "w": 1440,
+      "h": 11757,
+      "title": "Blog · Wutanfall oder Overload? Krisenmomente bei autistischen Kindern (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogOyun.dc.html": {
+      "x": 29200,
+      "y": 0,
+      "w": 1440,
+      "h": 8236,
+      "title": "Blog · Evde oyunla öğrenme: Yapılandırılmış oyun",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogOyunDe.dc.html": {
+      "x": 29200,
+      "y": 8356,
+      "w": 1440,
+      "h": 10350,
+      "title": "Blog · Spielend lernen zu Hause: Strukturiertes Spiel (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogGorsel.dc.html": {
+      "x": 30800,
+      "y": 0,
+      "w": 1440,
+      "h": 8593,
+      "title": "Blog · Görsel destekler ve sosyal öyküler: Evde nasıl hazırlanır?",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogGorselDe.dc.html": {
+      "x": 30800,
+      "y": 8713,
+      "w": 1440,
+      "h": 10753,
+      "title": "Blog · Visuelle Hilfen und Social Stories: So gestalten Sie sie zu Hause (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogAkraba.dc.html": {
+      "x": 32400,
+      "y": 0,
+      "w": 1440,
+      "h": 8960,
+      "title": "Blog · Akrabalara otizmi anlatmak: Düğünler, bayramlar, kalabalık sofralar",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogAkrabaDe.dc.html": {
+      "x": 32400,
+      "y": 9080,
+      "w": 1440,
+      "h": 11275,
+      "title": "Blog · Autismus in der Familie erklären: Hochzeiten, Feste, volle Tische (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogYeme.dc.html": {
+      "x": 34000,
+      "y": 0,
+      "w": 1440,
+      "h": 8640,
+      "title": "Blog · Seçici yeme: Çocuğum yalnızca birkaç şey yiyor",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogYemeDe.dc.html": {
+      "x": 34000,
+      "y": 8760,
+      "w": 1440,
+      "h": 10764,
+      "title": "Blog · Wählerisches Essen: Mein Kind isst nur wenige Dinge (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogUyku.dc.html": {
+      "x": 35600,
+      "y": 0,
+      "w": 1440,
+      "h": 8953,
+      "title": "Blog · Otizmli çocuklarda uyku",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogUykuDe.dc.html": {
+      "x": 35600,
+      "y": 9073,
+      "w": 1440,
+      "h": 10846,
+      "title": "Blog · Schlaf bei autistischen Kindern (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogTuvalet.dc.html": {
+      "x": 37200,
+      "y": 0,
+      "w": 1440,
+      "h": 9050,
+      "title": "Blog · Tuvalet eğitimi adım adım",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogTuvaletDe.dc.html": {
+      "x": 37200,
+      "y": 9170,
+      "w": 1440,
+      "h": 11167,
+      "title": "Blog · Toilettentraining Schritt für Schritt (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogMucize.dc.html": {
+      "x": 38800,
+      "y": 0,
+      "w": 1440,
+      "h": 8647,
+      "title": "Blog · “Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogMucizeDe.dc.html": {
+      "x": 38800,
+      "y": 8767,
+      "w": 1440,
+      "h": 10357,
+      "title": "Blog · „Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogOkul.dc.html": {
+      "x": 40400,
+      "y": 0,
+      "w": 1440,
+      "h": 9356,
+      "title": "Blog · Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogOkulDe.dc.html": {
+      "x": 40400,
+      "y": 9476,
+      "w": 1440,
+      "h": 11581,
+      "title": "Blog · Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei (DE)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogErkenEgitim.dc.html": {
+      "x": 42000,
+      "y": 0,
+      "w": 1440,
+      "h": 8532,
+      "title": "Blog · Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "BlogErkenEgitimDe.dc.html": {
+      "x": 42000,
+      "y": 8652,
+      "w": 1440,
+      "h": 10749,
+      "title": "Blog · Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden (DE)",
+      "expand": "fill",
+      "is_interactive": true
     }
   },
   "order": [
@@ -339,7 +537,29 @@
     "BlogEkran.dc.html",
     "BlogEkranDe.dc.html",
     "BlogKonusma.dc.html",
-    "BlogKonusmaDe.dc.html"
+    "BlogKonusmaDe.dc.html",
+    "BlogIkiDilli.dc.html",
+    "BlogIkiDilliDe.dc.html",
+    "BlogKriz.dc.html",
+    "BlogKrizDe.dc.html",
+    "BlogOyun.dc.html",
+    "BlogOyunDe.dc.html",
+    "BlogGorsel.dc.html",
+    "BlogGorselDe.dc.html",
+    "BlogAkraba.dc.html",
+    "BlogAkrabaDe.dc.html",
+    "BlogYeme.dc.html",
+    "BlogYemeDe.dc.html",
+    "BlogUyku.dc.html",
+    "BlogUykuDe.dc.html",
+    "BlogTuvalet.dc.html",
+    "BlogTuvaletDe.dc.html",
+    "BlogMucize.dc.html",
+    "BlogMucizeDe.dc.html",
+    "BlogOkul.dc.html",
+    "BlogOkulDe.dc.html",
+    "BlogErkenEgitim.dc.html",
+    "BlogErkenEgitimDe.dc.html"
   ],
   "notes": {},
   "designSystems": []
