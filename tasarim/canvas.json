@@ -511,6 +511,15 @@
       "title": "Blog · Kaynaklar bölümü önerileri",
       "expand": "fill",
       "is_interactive": true
+    },
+    "IlgiliOneri.dc.html": {
+      "x": 45200,
+      "y": 0,
+      "w": 1440,
+      "h": 2500,
+      "title": "Blog · İlgili yazılar bölümü önerileri",
+      "expand": "fill",
+      "is_interactive": true
     }
   },
   "order": [
@@ -569,7 +578,8 @@
     "BlogOkulDe.dc.html",
     "BlogErkenEgitim.dc.html",
     "BlogErkenEgitimDe.dc.html",
-    "KaynaklarOneri.dc.html"
+    "KaynaklarOneri.dc.html",
+    "IlgiliOneri.dc.html"
   ],
   "notes": {},
   "designSystems": []
