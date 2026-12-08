@@ -248,51 +248,51 @@ document.querySelectorAll('.mob-menu a').forEach(function (a) {
 
 # Category filter buttons are hidden until a category system is settled (user decision,
 # 6 Dec 2026). Set to True to show them again; cards keep their category labels.
-SHOW_FILTERS = False
+SHOW_FILTERS = True  # five categories approved by the user (8 Dec 2026)
 
 POSTS = {
     "tr": {
         "all": "Tümü",
-        "cats": ["Otizm", "Disleksi", "Aile", "Online eğitim", "İki dillilik"],
+        "cats": ["Otizmi anlamak", "İletişim ve dil", "Günlük yaşam", "Aile hayatı", "Eğitim ve okul"],
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
-            ("Otizm", "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?", "Erken başlamak neden önemli, araştırmalar ne söylüyor ve çocuğunuz için bir eğitim desteği seçerken hangi soruları sormalısınız?"),
-            ("Otizm", "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion", "Otizmli çocuğunuz anaokuluna, Kita'ya ya da okula mı başlıyor? Türkiye'de ve Almanya'da hangi haklar var, kime başvurulur ve çocuğunuzu ilk güne nasıl hazırlayabilirsiniz?"),
-            ("Otizm", "“Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?", "Kök hücre, oksijen kabini, özel diyetler, “arındırma” ürünleri: Araştırmalar ve resmî sağlık kurumları bu yöntemler hakkında ne söylüyor, kanıta dayalı destek neye benzer?"),
-            ("Otizm", "Tuvalet eğitimi adım adım", "Otizmli çocuklarda tuvalet eğitimi neden daha uzun sürebilir, çocuğunuzun hazır olduğunu nasıl anlarsınız ve bu beceriyi küçük adımlarla nasıl öğretebilirsiniz?"),
-            ("Otizm", "Otizmli çocuklarda uyku", "Otizmli çocuklarda uyku sorunları neden sık görülür, evde neler yapabilirsiniz ve ne zaman bir hekime danışmalısınız?"),
-            ("Otizm", "Seçici yeme: Çocuğum yalnızca birkaç şey yiyor", "Otizmli çocuklarda seçici yeme neden sık görülür, ne zaman bir hekime danışmak gerekir ve sofrada baskı kurmadan neler yapabilirsiniz?"),
-            ("Otizm", "Akrabalara otizmi anlatmak: Düğünler, bayramlar, kalabalık sofralar", "“Bizde öyle şey yok”, “Şımartmışsınız”… Akrabalara otizmi nasıl anlatabilirsiniz, düğünlere, bayramlara ve yaz tatilindeki Türkiye ziyaretlerine nasıl hazırlanabilirsiniz?"),
-            ("Otizm", "Görsel destekler ve sosyal öyküler: Evde nasıl hazırlanır?", "Resimli günlük programlar, adım adım çizelgeler ve sosyal öyküler otizmli çocuğun gününü daha öngörülebilir kılabilir. Evde nasıl hazırlanır, araştırmalar ne söylüyor?"),
-            ("Otizm", "Evde oyunla öğrenme: Yapılandırılmış oyun", "Otizmli çocuklar oyunla nasıl öğrenir, yapılandırılmış oyun nedir ve evdeki sıradan malzemelerle neler yapabilirsiniz?"),
-            ("Otizm", "Kriz anları: Öfke nöbeti mi, duyusal yüklenme mi?", "Otizmli çocuğunuz markette, düğünde ya da evde birden kontrolünü kaybettiğinde neler oluyor, o anda ne yapabilirsiniz ve krizler nasıl azaltılabilir?"),
-            ("Otizm", "İki dilli büyümek ve otizm: Evde Türkçe mi konuşalım, Almanca mı?", "İki dil otizmli çocuğun kafasını karıştırır mı? Araştırmalar ne söylüyor, evde hangi dili konuşmalı ve biri “Evde Almanca konuşun” derse ne yapabilirsiniz?"),
-            ("Otizm", "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim", "Konuşmayan ya da çok az konuşan otizmli çocuklar nasıl iletişim kurar, konuşma ne zaman gelir ve evde neler yapabilirsiniz?"),
-            ("Otizm", "Ekran otizme neden olur mu?", "Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?"),
-            ("Otizm", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
+            ("Eğitim ve okul", "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?", "Erken başlamak neden önemli, araştırmalar ne söylüyor ve çocuğunuz için bir eğitim desteği seçerken hangi soruları sormalısınız?"),
+            ("Eğitim ve okul", "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion", "Otizmli çocuğunuz anaokuluna, Kita'ya ya da okula mı başlıyor? Türkiye'de ve Almanya'da hangi haklar var, kime başvurulur ve çocuğunuzu ilk güne nasıl hazırlayabilirsiniz?"),
+            ("Otizmi anlamak", "“Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?", "Kök hücre, oksijen kabini, özel diyetler, “arındırma” ürünleri: Araştırmalar ve resmî sağlık kurumları bu yöntemler hakkında ne söylüyor, kanıta dayalı destek neye benzer?"),
+            ("Günlük yaşam", "Tuvalet eğitimi adım adım", "Otizmli çocuklarda tuvalet eğitimi neden daha uzun sürebilir, çocuğunuzun hazır olduğunu nasıl anlarsınız ve bu beceriyi küçük adımlarla nasıl öğretebilirsiniz?"),
+            ("Günlük yaşam", "Otizmli çocuklarda uyku", "Otizmli çocuklarda uyku sorunları neden sık görülür, evde neler yapabilirsiniz ve ne zaman bir hekime danışmalısınız?"),
+            ("Günlük yaşam", "Seçici yeme: Çocuğum yalnızca birkaç şey yiyor", "Otizmli çocuklarda seçici yeme neden sık görülür, ne zaman bir hekime danışmak gerekir ve sofrada baskı kurmadan neler yapabilirsiniz?"),
+            ("Aile hayatı", "Akrabalara otizmi anlatmak: Düğünler, bayramlar, kalabalık sofralar", "“Bizde öyle şey yok”, “Şımartmışsınız”… Akrabalara otizmi nasıl anlatabilirsiniz, düğünlere, bayramlara ve yaz tatilindeki Türkiye ziyaretlerine nasıl hazırlanabilirsiniz?"),
+            ("İletişim ve dil", "Görsel destekler ve sosyal öyküler: Evde nasıl hazırlanır?", "Resimli günlük programlar, adım adım çizelgeler ve sosyal öyküler otizmli çocuğun gününü daha öngörülebilir kılabilir. Evde nasıl hazırlanır, araştırmalar ne söylüyor?"),
+            ("Günlük yaşam", "Evde oyunla öğrenme: Yapılandırılmış oyun", "Otizmli çocuklar oyunla nasıl öğrenir, yapılandırılmış oyun nedir ve evdeki sıradan malzemelerle neler yapabilirsiniz?"),
+            ("Aile hayatı", "Kriz anları: Öfke nöbeti mi, duyusal yüklenme mi?", "Otizmli çocuğunuz markette, düğünde ya da evde birden kontrolünü kaybettiğinde neler oluyor, o anda ne yapabilirsiniz ve krizler nasıl azaltılabilir?"),
+            ("İletişim ve dil", "İki dilli büyümek ve otizm: Evde Türkçe mi konuşalım, Almanca mı?", "İki dil otizmli çocuğun kafasını karıştırır mı? Araştırmalar ne söylüyor, evde hangi dili konuşmalı ve biri “Evde Almanca konuşun” derse ne yapabilirsiniz?"),
+            ("İletişim ve dil", "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim", "Konuşmayan ya da çok az konuşan otizmli çocuklar nasıl iletişim kurar, konuşma ne zaman gelir ve evde neler yapabilirsiniz?"),
+            ("Otizmi anlamak", "Ekran otizme neden olur mu?", "Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?"),
+            ("Otizmi anlamak", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Göz teması, sosyal etkileşim ve tekrarlayan davranışlar. Hangi işaretler bir uzmana danışmak için sebep olmalı?"),
         ],
     },
     "de": {
         "all": "Alle",
-        "cats": ["Autismus", "Legasthenie", "Familie", "Online-Förderung", "Zweisprachigkeit"],
+        "cats": ["Autismus verstehen", "Kommunikation & Sprache", "Alltag", "Familienleben", "Förderung & Schule"],
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
-            ("Autismus", "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden", "Warum ist ein früher Beginn wichtig, was sagt die Forschung und welche Fragen sollten Sie stellen, wenn Sie eine Förderung für Ihr Kind auswählen?"),
-            ("Autismus", "Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei", "Ihr autistisches Kind kommt in die Kita, den Kindergarten oder die Schule? Welche Rechte gibt es in Deutschland und in der Türkei, wo stellen Sie Anträge und wie bereiten Sie Ihr Kind auf den ersten Tag vor?"),
-            ("Autismus", "„Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind", "Stammzellen, Sauerstoffkammer, Spezialdiäten, „Entgiftungs“-Produkte: Was sagen Forschung und offizielle Gesundheitsstellen zu diesen Verfahren, und wie sieht wissenschaftlich belegte Förderung aus?"),
-            ("Autismus", "Toilettentraining Schritt für Schritt", "Warum dauert das Toilettentraining bei autistischen Kindern oft länger, woran erkennen Sie, dass Ihr Kind bereit ist, und wie können Sie diese Fähigkeit in kleinen Schritten vermitteln?"),
-            ("Autismus", "Schlaf bei autistischen Kindern", "Warum haben autistische Kinder so oft Schlafprobleme, was können Sie zu Hause tun und wann sollten Sie ärztlichen Rat einholen?"),
-            ("Autismus", "Wählerisches Essen: Mein Kind isst nur wenige Dinge", "Warum ist wählerisches Essen bei autistischen Kindern so häufig, wann sollten Sie ärztlichen Rat einholen und was können Sie ohne Druck am Tisch tun?"),
-            ("Autismus", "Autismus in der Familie erklären: Hochzeiten, Feste, volle Tische", "„Bizde öyle şey yok“ – „So etwas gibt es bei uns nicht“… Wie Sie Verwandten Autismus erklären und sich auf Hochzeiten, Feste und Sommerbesuche in der Türkei vorbereiten können."),
-            ("Autismus", "Visuelle Hilfen und Social Stories: So gestalten Sie sie zu Hause", "Bebilderte Tagespläne, Schritt-für-Schritt-Karten und Social Stories können den Tag eines autistischen Kindes vorhersehbarer machen. Wie gestalten Sie sie zu Hause, und was sagt die Forschung?"),
-            ("Autismus", "Spielend lernen zu Hause: Strukturiertes Spiel", "Wie lernen autistische Kinder im Spiel, was ist strukturiertes Spiel und was können Sie mit ganz alltäglichen Dingen zu Hause tun?"),
-            ("Autismus", "Wutanfall oder Overload? Krisenmomente bei autistischen Kindern", "Was passiert, wenn Ihr autistisches Kind im Supermarkt, auf einer Hochzeit oder zu Hause plötzlich die Kontrolle verliert, was können Sie in diesem Moment tun und wie lassen sich Krisen verringern?"),
-            ("Autismus", "Zweisprachig aufwachsen mit Autismus: Zu Hause Türkisch oder Deutsch?", "Verwirren zwei Sprachen ein autistisches Kind? Was sagt die Forschung, welche Sprache sollten Sie zu Hause sprechen und was können Sie tun, wenn jemand sagt: „Sprechen Sie zu Hause Deutsch“?"),
-            ("Autismus", "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation", "Wie kommunizieren autistische Kinder, die nicht oder kaum sprechen, wann kommt die Sprache und was können Sie zu Hause tun?"),
-            ("Autismus", "Verursachen Bildschirme Autismus?", "Was die Forschung sagt, was hinter „virtuellem Autismus“ steckt und was Sie zu Hause tun können."),
-            ("Autismus", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
+            ("Förderung & Schule", "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden", "Warum ist ein früher Beginn wichtig, was sagt die Forschung und welche Fragen sollten Sie stellen, wenn Sie eine Förderung für Ihr Kind auswählen?"),
+            ("Förderung & Schule", "Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei", "Ihr autistisches Kind kommt in die Kita, den Kindergarten oder die Schule? Welche Rechte gibt es in Deutschland und in der Türkei, wo stellen Sie Anträge und wie bereiten Sie Ihr Kind auf den ersten Tag vor?"),
+            ("Autismus verstehen", "„Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind", "Stammzellen, Sauerstoffkammer, Spezialdiäten, „Entgiftungs“-Produkte: Was sagen Forschung und offizielle Gesundheitsstellen zu diesen Verfahren, und wie sieht wissenschaftlich belegte Förderung aus?"),
+            ("Alltag", "Toilettentraining Schritt für Schritt", "Warum dauert das Toilettentraining bei autistischen Kindern oft länger, woran erkennen Sie, dass Ihr Kind bereit ist, und wie können Sie diese Fähigkeit in kleinen Schritten vermitteln?"),
+            ("Alltag", "Schlaf bei autistischen Kindern", "Warum haben autistische Kinder so oft Schlafprobleme, was können Sie zu Hause tun und wann sollten Sie ärztlichen Rat einholen?"),
+            ("Alltag", "Wählerisches Essen: Mein Kind isst nur wenige Dinge", "Warum ist wählerisches Essen bei autistischen Kindern so häufig, wann sollten Sie ärztlichen Rat einholen und was können Sie ohne Druck am Tisch tun?"),
+            ("Familienleben", "Autismus in der Familie erklären: Hochzeiten, Feste, volle Tische", "„Bizde öyle şey yok“ – „So etwas gibt es bei uns nicht“… Wie Sie Verwandten Autismus erklären und sich auf Hochzeiten, Feste und Sommerbesuche in der Türkei vorbereiten können."),
+            ("Kommunikation & Sprache", "Visuelle Hilfen und Social Stories: So gestalten Sie sie zu Hause", "Bebilderte Tagespläne, Schritt-für-Schritt-Karten und Social Stories können den Tag eines autistischen Kindes vorhersehbarer machen. Wie gestalten Sie sie zu Hause, und was sagt die Forschung?"),
+            ("Alltag", "Spielend lernen zu Hause: Strukturiertes Spiel", "Wie lernen autistische Kinder im Spiel, was ist strukturiertes Spiel und was können Sie mit ganz alltäglichen Dingen zu Hause tun?"),
+            ("Familienleben", "Wutanfall oder Overload? Krisenmomente bei autistischen Kindern", "Was passiert, wenn Ihr autistisches Kind im Supermarkt, auf einer Hochzeit oder zu Hause plötzlich die Kontrolle verliert, was können Sie in diesem Moment tun und wie lassen sich Krisen verringern?"),
+            ("Kommunikation & Sprache", "Zweisprachig aufwachsen mit Autismus: Zu Hause Türkisch oder Deutsch?", "Verwirren zwei Sprachen ein autistisches Kind? Was sagt die Forschung, welche Sprache sollten Sie zu Hause sprechen und was können Sie tun, wenn jemand sagt: „Sprechen Sie zu Hause Deutsch“?"),
+            ("Kommunikation & Sprache", "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation", "Wie kommunizieren autistische Kinder, die nicht oder kaum sprechen, wann kommt die Sprache und was können Sie zu Hause tun?"),
+            ("Autismus verstehen", "Verursachen Bildschirme Autismus?", "Was die Forschung sagt, was hinter „virtuellem Autismus“ steckt und was Sie zu Hause tun können."),
+            ("Autismus verstehen", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Blickkontakt, soziale Interaktion und sich wiederholende Verhaltensweisen. Welche Anzeichen sind ein Grund, fachlichen Rat einzuholen?"),
         ],
     },
 }
@@ -389,38 +389,46 @@ def build_blog_list(content, lang):
         content = content[:m.start()] + block + content[m.end():]
         content = re.sub(r'<sc-if value="\{\{ hasMore \}\}".*?</sc-if>\n', "", content, count=1, flags=re.S)
         return content, ""
+    label = (f"Tümünü göster ({n} yazı)" if lang == "tr" else f"Alle anzeigen ({n} Beiträge)")
     block = (
         f'<div role="group" aria-label="{data["group"]}" style="display: flex; flex-wrap: wrap; gap: 10px">\n'
         + "\n".join(buttons) + "\n</div>\n"
-        + f'<p id="post-count" {count_style} aria-live="polite">{n} {data["suffix"][1]}</p>\n'
-        + grid_open + "\n" + "\n".join(cards) + "\n</div>\n" + up_html
+        + grid_open + "\n" + "\n".join(cards) + "\n</div>\n"
+        + f'<div id="show-all-wrap" style="display: flex; justify-content: center; margin-top: 32px"><button type="button" id="show-all" style="{BTN_MORE}">{label}</button></div>\n'
+        + up_html
     )
     content = content[:m.start()] + block + content[m.end():]
+    content = re.sub(r'<sc-if value="\{\{ hasMore \}\}".*?</sc-if>\n', "", content, count=1, flags=re.S)
 
     script = f"""<script>
 (function () {{
   var ON = {BTN_ON!r}, OFF = {BTN_OFF!r};
-  var one = {data["suffix"][0]!r}, many = {data["suffix"][1]!r};
+  var FIRST = {SHOW_FIRST}, FIRST_SMALL = {SHOW_FIRST_SMALL};
   var buttons = document.querySelectorAll('[data-filter]');
   var cards = document.querySelectorAll('[data-cat]');
-  var count = document.getElementById('post-count');
-  function apply(cat) {{
-    var n = 0;
+  var more = document.getElementById('show-all'), wrap = document.getElementById('show-all-wrap');
+  var cat = '*', expanded = false;
+  function apply() {{
+    var limit = (cat === '*' && !expanded) ? (window.innerWidth < 990 ? FIRST_SMALL : FIRST) : 1e9;
+    var n = 0, hiddenCount = 0;
     cards.forEach(function (c) {{
-      var show = cat === '*' || c.getAttribute('data-cat') === cat;
+      var match = cat === '*' || c.getAttribute('data-cat') === cat;
+      var show = match && n < limit;
+      if (match) n++;
+      if (match && !show) hiddenCount++;
       c.hidden = !show;
-      if (show) n++;
     }});
     buttons.forEach(function (b) {{
       var active = b.getAttribute('data-filter') === cat;
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
       b.setAttribute('style', active ? ON : OFF);
     }});
-    count.textContent = n + ' ' + (n === 1 ? one : many);
+    if (wrap) wrap.hidden = hiddenCount === 0;
   }}
-  buttons.forEach(function (b) {{
-    b.addEventListener('click', function () {{ apply(b.getAttribute('data-filter')); }});
-  }});
+  buttons.forEach(function (b) {{ b.addEventListener('click', function () {{ cat = b.getAttribute('data-filter'); apply(); }}); }});
+  if (more) more.addEventListener('click', function () {{ expanded = true; apply(); var f = document.querySelectorAll('[data-cat]:not([hidden])')[cat === '*' ? (window.innerWidth < 990 ? FIRST_SMALL : FIRST) : 0]; if (f) f.focus(); }});
+  window.addEventListener('resize', apply);
+  apply();
 }})();
 </script>"""
     return content, script
