@@ -60,6 +60,8 @@ a{color:#12312B}a:hover{color:#0B201C}
 .rh-body tbody td:first-child{font-weight:600;white-space:nowrap}
 @media (max-width: 560px){.rh-body table{font-size:14px}.rh-body th,.rh-body td{padding:8px 6px}}
 /* /rh */
+
+@media (max-width:700px){.rh-body table,.rh-body thead,.rh-body tbody,.rh-body tr,.rh-body td{display:block;width:auto}.rh-body thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.rh-body tr{padding:14px 0;border-bottom:1px solid #D9E0DC}.rh-body td{padding:2px 0;border:0;white-space:normal!important}.rh-body td:first-child{font-weight:700;color:#12312B;font-size:15px}.rh-body td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#3E5650}}
 </style>
 </helmet>
 <div id="top" style="width: 100%; background: #F4F6F3; color: #12312B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -175,10 +177,10 @@ a{color:#12312B}a:hover{color:#0B201C}
 <table>
 <thead><tr><th>Yaş</th><th>Türkiye<br><span>Aile ve Sosyal Hizmetler Bakanlığı</span></th><th>Almanya<br><span>Ulusal yönerge (2023)</span></th><th>Dünya Sağlık Örgütü</th></tr></thead>
 <tbody>
-<tr><td>0–1 yaş</td><td>Ekran yok</td><td>Ekran yok</td><td>Ekran yok</td></tr>
-<tr><td>1–2 yaş</td><td>Ekran yok</td><td>Ekran yok</td><td>1 yaşında önerilmez; 2 yaşında en fazla 1 saat, ne kadar az o kadar iyi</td></tr>
-<tr><td>3 yaş</td><td>Günde en fazla 30 dakika</td><td>Günde en fazla 30 dakika, her gün değil</td><td>Günde en fazla 1 saat</td></tr>
-<tr><td>4–5 yaş</td><td>4 yaşında 40, 5 yaşında 50 dakika</td><td>Günde en fazla 30 dakika, her gün değil (6 yaşa kadar)</td><td>4 yaşına kadar günde en fazla 1 saat</td></tr>
+<tr><td data-label="Yaş">0–1 yaş</td><td data-label="TürkiyeAile ve Sosyal Hizmetler Bakanlığı">Ekran yok</td><td data-label="AlmanyaUlusal yönerge (2023)">Ekran yok</td><td data-label="Dünya Sağlık Örgütü">Ekran yok</td></tr>
+<tr><td data-label="Yaş">1–2 yaş</td><td data-label="TürkiyeAile ve Sosyal Hizmetler Bakanlığı">Ekran yok</td><td data-label="AlmanyaUlusal yönerge (2023)">Ekran yok</td><td data-label="Dünya Sağlık Örgütü">1 yaşında önerilmez; 2 yaşında en fazla 1 saat, ne kadar az o kadar iyi</td></tr>
+<tr><td data-label="Yaş">3 yaş</td><td data-label="TürkiyeAile ve Sosyal Hizmetler Bakanlığı">Günde en fazla 30 dakika</td><td data-label="AlmanyaUlusal yönerge (2023)">Günde en fazla 30 dakika, her gün değil</td><td data-label="Dünya Sağlık Örgütü">Günde en fazla 1 saat</td></tr>
+<tr><td data-label="Yaş">4–5 yaş</td><td data-label="TürkiyeAile ve Sosyal Hizmetler Bakanlığı">4 yaşında 40, 5 yaşında 50 dakika</td><td data-label="AlmanyaUlusal yönerge (2023)">Günde en fazla 30 dakika, her gün değil (6 yaşa kadar)</td><td data-label="Dünya Sağlık Örgütü">4 yaşına kadar günde en fazla 1 saat</td></tr>
 </tbody>
 </table>
 <p>Türkiye'deki öneriye göre 6 yaşında süre günde en fazla 60 dakika. Amerikan Pediatri Akademisi (AAP) de benzer bir çizgide: 18 aydan küçük çocuklar için görüntülü görüşme dışında ekran önermiyor. 18–24 ay arasında dikkatle seçilmiş içeriği bir yetişkinle birlikte izlemeyi, 2–5 yaş arasında ise günde en fazla bir saat ve yine birlikte izlemeyi öneriyor.</p>

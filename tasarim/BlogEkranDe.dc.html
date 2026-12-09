@@ -61,6 +61,8 @@ h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
 .rh-body tbody td:first-child{font-weight:600;white-space:nowrap}
 @media (max-width: 560px){.rh-body table{font-size:14px}.rh-body th,.rh-body td{padding:8px 6px}}
 /* /rh */
+
+@media (max-width:700px){.rh-body table,.rh-body thead,.rh-body tbody,.rh-body tr,.rh-body td{display:block;width:auto}.rh-body thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.rh-body tr{padding:14px 0;border-bottom:1px solid #D9E0DC}.rh-body td{padding:2px 0;border:0;white-space:normal!important}.rh-body td:first-child{font-weight:700;color:#12312B;font-size:15px}.rh-body td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#3E5650}}
 </style>
 </helmet>
 <div id="top" style="width: 100%; background: #F4F6F3; color: #12312B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -176,10 +178,10 @@ h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
 <table>
 <thead><tr><th>Alter</th><th>Deutschland<br><span>S2k-Leitlinie (2023)</span></th><th>Türkei<br><span>Familienministerium</span></th><th>Weltgesundheits&shy;organisation</th></tr></thead>
 <tbody>
-<tr><td>0–1 Jahr</td><td>Kein Bildschirm</td><td>Kein Bildschirm</td><td>Kein Bildschirm</td></tr>
-<tr><td>1–2 Jahre</td><td>Kein Bildschirm</td><td>Kein Bildschirm</td><td>Mit 1 Jahr nicht empfohlen; mit 2 Jahren höchstens 1 Stunde, je weniger, desto besser</td></tr>
-<tr><td>3 Jahre</td><td>Höchstens 30 Minuten, nicht täglich</td><td>Höchstens 30 Minuten am Tag</td><td>Höchstens 1 Stunde am Tag</td></tr>
-<tr><td>4–5 Jahre</td><td>Höchstens 30 Minuten, nicht täglich (bis 6 Jahre)</td><td>Mit 4 Jahren 40, mit 5 Jahren 50 Minuten</td><td>Bis 4 Jahre höchstens 1 Stunde am Tag</td></tr>
+<tr><td data-label="Alter">0–1 Jahr</td><td data-label="DeutschlandS2k-Leitlinie (2023)">Kein Bildschirm</td><td data-label="TürkeiFamilienministerium">Kein Bildschirm</td><td data-label="Weltgesundheits&shy;organisation">Kein Bildschirm</td></tr>
+<tr><td data-label="Alter">1–2 Jahre</td><td data-label="DeutschlandS2k-Leitlinie (2023)">Kein Bildschirm</td><td data-label="TürkeiFamilienministerium">Kein Bildschirm</td><td data-label="Weltgesundheits&shy;organisation">Mit 1 Jahr nicht empfohlen; mit 2 Jahren höchstens 1 Stunde, je weniger, desto besser</td></tr>
+<tr><td data-label="Alter">3 Jahre</td><td data-label="DeutschlandS2k-Leitlinie (2023)">Höchstens 30 Minuten, nicht täglich</td><td data-label="TürkeiFamilienministerium">Höchstens 30 Minuten am Tag</td><td data-label="Weltgesundheits&shy;organisation">Höchstens 1 Stunde am Tag</td></tr>
+<tr><td data-label="Alter">4–5 Jahre</td><td data-label="DeutschlandS2k-Leitlinie (2023)">Höchstens 30 Minuten, nicht täglich (bis 6 Jahre)</td><td data-label="TürkeiFamilienministerium">Mit 4 Jahren 40, mit 5 Jahren 50 Minuten</td><td data-label="Weltgesundheits&shy;organisation">Bis 4 Jahre höchstens 1 Stunde am Tag</td></tr>
 </tbody>
 </table>
 <p>In der Türkei werden für Sechsjährige höchstens 60 Minuten am Tag empfohlen. Die American Academy of Pediatrics (AAP) empfiehlt Ähnliches: unter 18 Monaten keine Bildschirmmedien außer Videotelefonaten, mit 18–24 Monaten sorgfältig ausgewählte Inhalte gemeinsam mit einem Erwachsenen, mit 2–5 Jahren höchstens eine Stunde am Tag, ebenfalls gemeinsam.</p>
