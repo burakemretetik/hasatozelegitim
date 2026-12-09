@@ -1,596 +1,496 @@
 {
-  "v": 3,
-  "createdOnFiles": {
-    "v": 1,
-    "at": "2026-10-27T12:00:00Z"
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-10-27T12:00:00Z"
+ },
+ "title": "Hasat Özel Eğitim Website",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 5600,
+   "title": "Ana sayfa · Türkçe",
+   "expand": "fill",
+   "is_interactive": true
   },
-  "title": "Hasat Özel Eğitim Website",
-  "launch": {
-    "view": "canvas"
+  "Deutsch.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 5800,
+   "title": "Startseite · Deutsch",
+   "expand": "fill",
+   "is_interactive": true
   },
-  "pages": [],
-  "boards": {
-    "Main.dc.html": {
-      "x": 0,
-      "y": 0,
-      "w": 1440,
-      "h": 5600,
-      "title": "Ana sayfa · Türkçe",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Deutsch.dc.html": {
-      "x": 1520,
-      "y": 0,
-      "w": 1440,
-      "h": 5800,
-      "title": "Startseite · Deutsch",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Blog.dc.html": {
-      "x": 3040,
-      "y": 0,
-      "w": 1440,
-      "h": 2300,
-      "title": "Blog · Yazılar",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogYazi.dc.html": {
-      "x": 4560,
-      "y": 0,
-      "w": 1440,
-      "h": 3400,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Yazı sayfası",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogDe.dc.html": {
-      "x": 3040,
-      "y": 2420,
-      "w": 1440,
-      "h": 2300,
-      "title": "Blog · Beiträge (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogYaziDe.dc.html": {
-      "x": 4560,
-      "y": 3520,
-      "w": 1440,
-      "h": 3500,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Beitrag (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Logo.dc.html": {
-      "x": -1560,
-      "y": 0,
-      "w": 1440,
-      "h": 1040,
-      "title": "Logo"
-    },
-    "BlogOtizm.dc.html": {
-      "x": 6080,
-      "y": 0,
-      "w": 1440,
-      "h": 9266,
-      "title": "Blog · Otizmde erken belirtiler",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogOtizmDe.dc.html": {
-      "x": 6080,
-      "y": 4420,
-      "w": 1440,
-      "h": 11728,
-      "title": "Blog · Frühe Anzeichen (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogIkiDil.dc.html": {
-      "x": 7600,
-      "y": 0,
-      "w": 1440,
-      "h": 4300,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · İki dilli büyümek",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogIkiDilDe.dc.html": {
-      "x": 7600,
-      "y": 4420,
-      "w": 1440,
-      "h": 4500,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Zweisprachig (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Kunye.dc.html": {
-      "x": 9120,
-      "y": 0,
-      "w": 1440,
-      "h": 2200,
-      "title": "Künye",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Impressum.dc.html": {
-      "x": 9120,
-      "y": 2320,
-      "w": 1440,
-      "h": 2300,
-      "title": "Impressum (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Gizlilik.dc.html": {
-      "x": 10640,
-      "y": 0,
-      "w": 1440,
-      "h": 4300,
-      "title": "Gizlilik",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Datenschutz.dc.html": {
-      "x": 10640,
-      "y": 4420,
-      "w": 1440,
-      "h": 4500,
-      "title": "Datenschutz (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogDisleksi.dc.html": {
-      "x": 12160,
-      "y": 0,
-      "w": 1440,
-      "h": 4100,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Disleksinin ilk işaretleri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogDisleksiDe.dc.html": {
-      "x": 12160,
-      "y": 4220,
-      "w": 1440,
-      "h": 4300,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Legasthenie (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogRutin.dc.html": {
-      "x": 13680,
-      "y": 0,
-      "w": 1440,
-      "h": 3900,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Günlük rutinler",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogRutinDe.dc.html": {
-      "x": 13680,
-      "y": 4020,
-      "w": 1440,
-      "h": 4100,
-      "title": "Arşiv (siteden kaldırıldı) · Blog · Tagesabläufe (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "IllustrasyonOneri.dc.html": {
-      "x": -1560,
-      "y": 1160,
-      "w": 1440,
-      "h": 900,
-      "title": "Hakkımızda · illüstrasyon önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "IletisimOneri.dc.html": {
-      "x": -1560,
-      "y": 2180,
-      "w": 1440,
-      "h": 3400,
-      "title": "İletişim · illüstrasyon önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "Bulunamadi.dc.html": {
-      "x": 15200,
-      "y": 0,
-      "w": 1440,
-      "h": 1500,
-      "title": "404 · Sayfa bulunamadı",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BulunamadiDe.dc.html": {
-      "x": 15200,
-      "y": 1620,
-      "w": 1440,
-      "h": 1500,
-      "title": "404 · Seite nicht gefunden (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogAlmanyaTaslak.dc.html": {
-      "x": 16720,
-      "y": 0,
-      "w": 1440,
-      "h": 3600,
-      "title": "TASLAK · Blog · Almanya'da otizm rehberi",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "HanifeTetik.dc.html": {
-      "x": 18240,
-      "y": 0,
-      "w": 1440,
-      "h": 2600,
-      "title": "Hanife Tetik · Profil",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "HanifeTetikDe.dc.html": {
-      "x": 18240,
-      "y": 2720,
-      "w": 1440,
-      "h": 2600,
-      "title": "Hanife Tetik · Profil (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogRehber.dc.html": {
-      "x": 19760,
-      "y": 0,
-      "w": 1440,
-      "h": 7600,
-      "title": "Blog · Otizm nedir? (rehber)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogRehberDe.dc.html": {
-      "x": 19760,
-      "y": 7720,
-      "w": 1440,
-      "h": 8400,
-      "title": "Blog · Was ist Autismus? (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "IcindekilerOneri.dc.html": {
-      "x": 21280,
-      "y": 0,
-      "w": 1440,
-      "h": 3904,
-      "title": "Rehber · İçindekiler önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogEkran.dc.html": {
-      "x": 22800,
-      "y": 0,
-      "w": 1440,
-      "h": 7000,
-      "title": "Blog · Ekran otizme neden olur mu?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogEkranDe.dc.html": {
-      "x": 22800,
-      "y": 7120,
-      "w": 1440,
-      "h": 7600,
-      "title": "Blog · Verursachen Bildschirme Autismus? (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogKonusma.dc.html": {
-      "x": 24400,
-      "y": 0,
-      "w": 1440,
-      "h": 7800,
-      "title": "Blog · Konuşmayan çocuk",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogKonusmaDe.dc.html": {
-      "x": 24400,
-      "y": 7920,
-      "w": 1440,
-      "h": 8600,
-      "title": "Blog · Wenn das Kind nicht spricht (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogIkiDilli.dc.html": {
-      "x": 26000,
-      "y": 0,
-      "w": 1440,
-      "h": 9093,
-      "title": "Blog · İki dilli büyümek ve otizm: Evde Türkçe mi konuşalım, Almanca mı?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogIkiDilliDe.dc.html": {
-      "x": 26000,
-      "y": 9213,
-      "w": 1440,
-      "h": 11275,
-      "title": "Blog · Zweisprachig aufwachsen mit Autismus: Zu Hause Türkisch oder Deutsch? (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogKriz.dc.html": {
-      "x": 27600,
-      "y": 0,
-      "w": 1440,
-      "h": 9363,
-      "title": "Blog · Kriz anları: Öfke nöbeti mi, duyusal yüklenme mi?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogKrizDe.dc.html": {
-      "x": 27600,
-      "y": 9483,
-      "w": 1440,
-      "h": 11757,
-      "title": "Blog · Wutanfall oder Overload? Krisenmomente bei autistischen Kindern (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogOyun.dc.html": {
-      "x": 29200,
-      "y": 0,
-      "w": 1440,
-      "h": 8236,
-      "title": "Blog · Evde oyunla öğrenme: Yapılandırılmış oyun",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogOyunDe.dc.html": {
-      "x": 29200,
-      "y": 8356,
-      "w": 1440,
-      "h": 10350,
-      "title": "Blog · Spielend lernen zu Hause: Strukturiertes Spiel (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogGorsel.dc.html": {
-      "x": 30800,
-      "y": 0,
-      "w": 1440,
-      "h": 8593,
-      "title": "Blog · Görsel destekler ve sosyal öyküler: Evde nasıl hazırlanır?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogGorselDe.dc.html": {
-      "x": 30800,
-      "y": 8713,
-      "w": 1440,
-      "h": 10753,
-      "title": "Blog · Visuelle Hilfen und Social Stories: So gestalten Sie sie zu Hause (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogAkraba.dc.html": {
-      "x": 32400,
-      "y": 0,
-      "w": 1440,
-      "h": 8960,
-      "title": "Blog · Akrabalara otizmi anlatmak: Düğünler, bayramlar, kalabalık sofralar",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogAkrabaDe.dc.html": {
-      "x": 32400,
-      "y": 9080,
-      "w": 1440,
-      "h": 11275,
-      "title": "Blog · Autismus in der Familie erklären: Hochzeiten, Feste, volle Tische (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogYeme.dc.html": {
-      "x": 34000,
-      "y": 0,
-      "w": 1440,
-      "h": 8640,
-      "title": "Blog · Seçici yeme: Çocuğum yalnızca birkaç şey yiyor",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogYemeDe.dc.html": {
-      "x": 34000,
-      "y": 8760,
-      "w": 1440,
-      "h": 10764,
-      "title": "Blog · Wählerisches Essen: Mein Kind isst nur wenige Dinge (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogUyku.dc.html": {
-      "x": 35600,
-      "y": 0,
-      "w": 1440,
-      "h": 8953,
-      "title": "Blog · Otizmli çocuklarda uyku",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogUykuDe.dc.html": {
-      "x": 35600,
-      "y": 9073,
-      "w": 1440,
-      "h": 10846,
-      "title": "Blog · Schlaf bei autistischen Kindern (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogTuvalet.dc.html": {
-      "x": 37200,
-      "y": 0,
-      "w": 1440,
-      "h": 9050,
-      "title": "Blog · Tuvalet eğitimi adım adım",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogTuvaletDe.dc.html": {
-      "x": 37200,
-      "y": 9170,
-      "w": 1440,
-      "h": 11167,
-      "title": "Blog · Toilettentraining Schritt für Schritt (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogMucize.dc.html": {
-      "x": 38800,
-      "y": 0,
-      "w": 1440,
-      "h": 8647,
-      "title": "Blog · “Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogMucizeDe.dc.html": {
-      "x": 38800,
-      "y": 8767,
-      "w": 1440,
-      "h": 10357,
-      "title": "Blog · „Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogOkul.dc.html": {
-      "x": 40400,
-      "y": 0,
-      "w": 1440,
-      "h": 9356,
-      "title": "Blog · Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogOkulDe.dc.html": {
-      "x": 40400,
-      "y": 9476,
-      "w": 1440,
-      "h": 11581,
-      "title": "Blog · Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogErkenEgitim.dc.html": {
-      "x": 42000,
-      "y": 0,
-      "w": 1440,
-      "h": 8532,
-      "title": "Blog · Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "BlogErkenEgitimDe.dc.html": {
-      "x": 42000,
-      "y": 8652,
-      "w": 1440,
-      "h": 10749,
-      "title": "Blog · Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden (DE)",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "KaynaklarOneri.dc.html": {
-      "x": 43600,
-      "y": 0,
-      "w": 1440,
-      "h": 2950,
-      "title": "Blog · Kaynaklar bölümü önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "IlgiliOneri.dc.html": {
-      "x": 45200,
-      "y": 0,
-      "w": 1440,
-      "h": 2500,
-      "title": "Blog · İlgili yazılar bölümü önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    },
-    "IlgiliOneri2.dc.html": {
-      "x": 46800,
-      "y": 0,
-      "w": 1440,
-      "h": 4550,
-      "title": "Blog · İlgili yazılar yerleşim önerileri",
-      "expand": "fill",
-      "is_interactive": true
-    }
+  "Blog.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2300,
+   "title": "Blog · Yazılar",
+   "expand": "fill",
+   "is_interactive": true
   },
-  "order": [
-    "Main.dc.html",
-    "Deutsch.dc.html",
-    "Blog.dc.html",
-    "BlogYazi.dc.html",
-    "BlogDe.dc.html",
-    "BlogYaziDe.dc.html",
-    "BlogOtizm.dc.html",
-    "BlogOtizmDe.dc.html",
-    "BlogIkiDil.dc.html",
-    "BlogIkiDilDe.dc.html",
-    "BlogDisleksi.dc.html",
-    "BlogDisleksiDe.dc.html",
-    "BlogRutin.dc.html",
-    "BlogRutinDe.dc.html",
-    "BlogAlmanyaTaslak.dc.html",
-    "Kunye.dc.html",
-    "Impressum.dc.html",
-    "Gizlilik.dc.html",
-    "Datenschutz.dc.html",
-    "Bulunamadi.dc.html",
-    "BulunamadiDe.dc.html",
-    "HanifeTetik.dc.html",
-    "HanifeTetikDe.dc.html",
-    "Logo.dc.html",
-    "IllustrasyonOneri.dc.html",
-    "IletisimOneri.dc.html",
-    "BlogRehber.dc.html",
-    "BlogRehberDe.dc.html",
-    "IcindekilerOneri.dc.html",
-    "BlogEkran.dc.html",
-    "BlogEkranDe.dc.html",
-    "BlogKonusma.dc.html",
-    "BlogKonusmaDe.dc.html",
-    "BlogIkiDilli.dc.html",
-    "BlogIkiDilliDe.dc.html",
-    "BlogKriz.dc.html",
-    "BlogKrizDe.dc.html",
-    "BlogOyun.dc.html",
-    "BlogOyunDe.dc.html",
-    "BlogGorsel.dc.html",
-    "BlogGorselDe.dc.html",
-    "BlogAkraba.dc.html",
-    "BlogAkrabaDe.dc.html",
-    "BlogYeme.dc.html",
-    "BlogYemeDe.dc.html",
-    "BlogUyku.dc.html",
-    "BlogUykuDe.dc.html",
-    "BlogTuvalet.dc.html",
-    "BlogTuvaletDe.dc.html",
-    "BlogMucize.dc.html",
-    "BlogMucizeDe.dc.html",
-    "BlogOkul.dc.html",
-    "BlogOkulDe.dc.html",
-    "BlogErkenEgitim.dc.html",
-    "BlogErkenEgitimDe.dc.html",
-    "KaynaklarOneri.dc.html",
-    "IlgiliOneri.dc.html",
-    "IlgiliOneri2.dc.html"
-  ],
-  "notes": {},
-  "designSystems": []
+  "BlogYazi.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 3400,
+   "title": "Arşiv (siteden kaldırıldı) · Blog · Yazı sayfası",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogDe.dc.html": {
+   "x": 3040,
+   "y": 2420,
+   "w": 1440,
+   "h": 2300,
+   "title": "Blog · Beiträge (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogYaziDe.dc.html": {
+   "x": 4560,
+   "y": 3520,
+   "w": 1440,
+   "h": 3500,
+   "title": "Arşiv (siteden kaldırıldı) · Blog · Beitrag (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Logo.dc.html": {
+   "x": -1560,
+   "y": 0,
+   "w": 1440,
+   "h": 1040,
+   "title": "Logo"
+  },
+  "BlogOtizm.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 9266,
+   "title": "Blog · Otizmde erken belirtiler",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogOtizmDe.dc.html": {
+   "x": 6080,
+   "y": 4420,
+   "w": 1440,
+   "h": 11728,
+   "title": "Blog · Frühe Anzeichen (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Kunye.dc.html": {
+   "x": 9120,
+   "y": 0,
+   "w": 1440,
+   "h": 2200,
+   "title": "Künye",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Impressum.dc.html": {
+   "x": 9120,
+   "y": 2320,
+   "w": 1440,
+   "h": 2300,
+   "title": "Impressum (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Gizlilik.dc.html": {
+   "x": 10640,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Gizlilik",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Datenschutz.dc.html": {
+   "x": 10640,
+   "y": 4420,
+   "w": 1440,
+   "h": 4500,
+   "title": "Datenschutz (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "IllustrasyonOneri.dc.html": {
+   "x": -1560,
+   "y": 1160,
+   "w": 1440,
+   "h": 900,
+   "title": "Hakkımızda · illüstrasyon önerileri",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "IletisimOneri.dc.html": {
+   "x": -1560,
+   "y": 2180,
+   "w": 1440,
+   "h": 3400,
+   "title": "İletişim · illüstrasyon önerileri",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Bulunamadi.dc.html": {
+   "x": 15200,
+   "y": 0,
+   "w": 1440,
+   "h": 1500,
+   "title": "404 · Sayfa bulunamadı",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BulunamadiDe.dc.html": {
+   "x": 15200,
+   "y": 1620,
+   "w": 1440,
+   "h": 1500,
+   "title": "404 · Seite nicht gefunden (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogAlmanyaTaslak.dc.html": {
+   "x": 16720,
+   "y": 0,
+   "w": 1440,
+   "h": 3600,
+   "title": "TASLAK · Blog · Almanya'da otizm rehberi",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HanifeTetik.dc.html": {
+   "x": 18240,
+   "y": 0,
+   "w": 1440,
+   "h": 2600,
+   "title": "Hanife Tetik · Profil",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HanifeTetikDe.dc.html": {
+   "x": 18240,
+   "y": 2720,
+   "w": 1440,
+   "h": 2600,
+   "title": "Hanife Tetik · Profil (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogRehber.dc.html": {
+   "x": 19760,
+   "y": 0,
+   "w": 1440,
+   "h": 7600,
+   "title": "Blog · Otizm nedir? (rehber)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogRehberDe.dc.html": {
+   "x": 19760,
+   "y": 7720,
+   "w": 1440,
+   "h": 8400,
+   "title": "Blog · Was ist Autismus? (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogEkran.dc.html": {
+   "x": 22800,
+   "y": 0,
+   "w": 1440,
+   "h": 7000,
+   "title": "Blog · Ekran otizme neden olur mu?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogEkranDe.dc.html": {
+   "x": 22800,
+   "y": 7120,
+   "w": 1440,
+   "h": 7600,
+   "title": "Blog · Verursachen Bildschirme Autismus? (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogKonusma.dc.html": {
+   "x": 24400,
+   "y": 0,
+   "w": 1440,
+   "h": 7800,
+   "title": "Blog · Konuşmayan çocuk",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogKonusmaDe.dc.html": {
+   "x": 24400,
+   "y": 7920,
+   "w": 1440,
+   "h": 8600,
+   "title": "Blog · Wenn das Kind nicht spricht (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogIkiDilli.dc.html": {
+   "x": 26000,
+   "y": 0,
+   "w": 1440,
+   "h": 9093,
+   "title": "Blog · İki dilli büyümek ve otizm: Evde Türkçe mi konuşalım, Almanca mı?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogIkiDilliDe.dc.html": {
+   "x": 26000,
+   "y": 9213,
+   "w": 1440,
+   "h": 11275,
+   "title": "Blog · Zweisprachig aufwachsen mit Autismus: Zu Hause Türkisch oder Deutsch? (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogKriz.dc.html": {
+   "x": 27600,
+   "y": 0,
+   "w": 1440,
+   "h": 9363,
+   "title": "Blog · Kriz anları: Öfke nöbeti mi, duyusal yüklenme mi?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogKrizDe.dc.html": {
+   "x": 27600,
+   "y": 9483,
+   "w": 1440,
+   "h": 11757,
+   "title": "Blog · Wutanfall oder Overload? Krisenmomente bei autistischen Kindern (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogOyun.dc.html": {
+   "x": 29200,
+   "y": 0,
+   "w": 1440,
+   "h": 8236,
+   "title": "Blog · Evde oyunla öğrenme: Yapılandırılmış oyun",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogOyunDe.dc.html": {
+   "x": 29200,
+   "y": 8356,
+   "w": 1440,
+   "h": 10350,
+   "title": "Blog · Spielend lernen zu Hause: Strukturiertes Spiel (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogGorsel.dc.html": {
+   "x": 30800,
+   "y": 0,
+   "w": 1440,
+   "h": 8593,
+   "title": "Blog · Görsel destekler ve sosyal öyküler: Evde nasıl hazırlanır?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogGorselDe.dc.html": {
+   "x": 30800,
+   "y": 8713,
+   "w": 1440,
+   "h": 10753,
+   "title": "Blog · Visuelle Hilfen und Social Stories: So gestalten Sie sie zu Hause (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogAkraba.dc.html": {
+   "x": 32400,
+   "y": 0,
+   "w": 1440,
+   "h": 8960,
+   "title": "Blog · Akrabalara otizmi anlatmak: Düğünler, bayramlar, kalabalık sofralar",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogAkrabaDe.dc.html": {
+   "x": 32400,
+   "y": 9080,
+   "w": 1440,
+   "h": 11275,
+   "title": "Blog · Autismus in der Familie erklären: Hochzeiten, Feste, volle Tische (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogYeme.dc.html": {
+   "x": 34000,
+   "y": 0,
+   "w": 1440,
+   "h": 8640,
+   "title": "Blog · Seçici yeme: Çocuğum yalnızca birkaç şey yiyor",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogYemeDe.dc.html": {
+   "x": 34000,
+   "y": 8760,
+   "w": 1440,
+   "h": 10764,
+   "title": "Blog · Wählerisches Essen: Mein Kind isst nur wenige Dinge (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogUyku.dc.html": {
+   "x": 35600,
+   "y": 0,
+   "w": 1440,
+   "h": 8953,
+   "title": "Blog · Otizmli çocuklarda uyku",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogUykuDe.dc.html": {
+   "x": 35600,
+   "y": 9073,
+   "w": 1440,
+   "h": 10846,
+   "title": "Blog · Schlaf bei autistischen Kindern (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogTuvalet.dc.html": {
+   "x": 37200,
+   "y": 0,
+   "w": 1440,
+   "h": 9050,
+   "title": "Blog · Tuvalet eğitimi adım adım",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogTuvaletDe.dc.html": {
+   "x": 37200,
+   "y": 9170,
+   "w": 1440,
+   "h": 11167,
+   "title": "Blog · Toilettentraining Schritt für Schritt (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogMucize.dc.html": {
+   "x": 38800,
+   "y": 0,
+   "w": 1440,
+   "h": 8647,
+   "title": "Blog · “Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogMucizeDe.dc.html": {
+   "x": 38800,
+   "y": 8767,
+   "w": 1440,
+   "h": 10357,
+   "title": "Blog · „Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogOkul.dc.html": {
+   "x": 40400,
+   "y": 0,
+   "w": 1440,
+   "h": 9356,
+   "title": "Blog · Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogOkulDe.dc.html": {
+   "x": 40400,
+   "y": 9476,
+   "w": 1440,
+   "h": 11581,
+   "title": "Blog · Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogErkenEgitim.dc.html": {
+   "x": 42000,
+   "y": 0,
+   "w": 1440,
+   "h": 8532,
+   "title": "Blog · Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "BlogErkenEgitimDe.dc.html": {
+   "x": 42000,
+   "y": 8652,
+   "w": 1440,
+   "h": 10749,
+   "title": "Blog · Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden (DE)",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Deutsch.dc.html",
+  "Blog.dc.html",
+  "BlogYazi.dc.html",
+  "BlogDe.dc.html",
+  "BlogYaziDe.dc.html",
+  "BlogOtizm.dc.html",
+  "BlogOtizmDe.dc.html",
+  "BlogAlmanyaTaslak.dc.html",
+  "Kunye.dc.html",
+  "Impressum.dc.html",
+  "Gizlilik.dc.html",
+  "Datenschutz.dc.html",
+  "Bulunamadi.dc.html",
+  "BulunamadiDe.dc.html",
+  "HanifeTetik.dc.html",
+  "HanifeTetikDe.dc.html",
+  "Logo.dc.html",
+  "IllustrasyonOneri.dc.html",
+  "IletisimOneri.dc.html",
+  "BlogRehber.dc.html",
+  "BlogRehberDe.dc.html",
+  "BlogEkran.dc.html",
+  "BlogEkranDe.dc.html",
+  "BlogKonusma.dc.html",
+  "BlogKonusmaDe.dc.html",
+  "BlogIkiDilli.dc.html",
+  "BlogIkiDilliDe.dc.html",
+  "BlogKriz.dc.html",
+  "BlogKrizDe.dc.html",
+  "BlogOyun.dc.html",
+  "BlogOyunDe.dc.html",
+  "BlogGorsel.dc.html",
+  "BlogGorselDe.dc.html",
+  "BlogAkraba.dc.html",
+  "BlogAkrabaDe.dc.html",
+  "BlogYeme.dc.html",
+  "BlogYemeDe.dc.html",
+  "BlogUyku.dc.html",
+  "BlogUykuDe.dc.html",
+  "BlogTuvalet.dc.html",
+  "BlogTuvaletDe.dc.html",
+  "BlogMucize.dc.html",
+  "BlogMucizeDe.dc.html",
+  "BlogOkul.dc.html",
+  "BlogOkulDe.dc.html",
+  "BlogErkenEgitim.dc.html",
+  "BlogErkenEgitimDe.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
 }
