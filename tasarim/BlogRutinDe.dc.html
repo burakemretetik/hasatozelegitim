@@ -27,6 +27,7 @@ h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
 .mob-panel a:last-child{border-bottom:0}
 @media (max-width: 880px){.mob-menu{display:block}.hdr-right{gap:10px!important}}
 /* ft */.ft-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}.ft a:hover{color:#F4F6F3!important}.ft-mob{display:none}@media (max-width: 880px){.ft-desk{display:none}.ft-mob{display:block}}/* /ft */
+.rel-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px}.rel-grid:has(>a:nth-child(3)){grid-template-columns:repeat(3,1fr)}.rel-grid>a{display:flex;flex-direction:column;gap:14px;box-sizing:border-box;padding:clamp(22px,3vw,36px) clamp(22px,3vw,40px);border-radius:24px;background:#FFFFFF;border:1px solid #B7C6BF;color:#12312B;text-decoration:none}.rel-chip{align-self:flex-start;padding:6px 12px;border-radius:999px;background:#D6E2DB;font-size:13px;font-weight:600}.rel-grid>a h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:clamp(18px,1.7vw,22px);line-height:1.3;letter-spacing:-0.01em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.rel-grid>a p{margin:0;font-size:16px;line-height:1.6;color:#3E5650;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.rel-more{margin-top:auto;padding-top:4px;font-size:15px;font-weight:600}.rel-grid:has(>a:only-child){grid-template-columns:1fr}@media (min-width:761px){.rel-grid>a:only-child{display:grid!important;grid-template-columns:1fr auto;grid-template-areas:'c m' 't m' 'e m';gap:12px 40px;align-items:center}.rel-grid>a:only-child .rel-chip{grid-area:c;justify-self:start}.rel-grid>a:only-child h3{grid-area:t}.rel-grid>a:only-child p{grid-area:e}.rel-grid>a:only-child .rel-more{grid-area:m;margin:0;padding:0;white-space:nowrap}}@media (max-width:760px){.rel-grid,.rel-grid:has(>a:nth-child(3)){grid-template-columns:1fr}.rel-grid>a{padding:22px}}
 </style>
 </helmet>
 <div id="top" style="width: 100%; background: #F4F6F3; color: #12312B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -115,12 +116,12 @@ h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
 <section aria-labelledby="weiterlesen" style="padding: clamp(64px, 8vw, 104px) 24px">
 <div style="max-width: 1200px; margin: 0 auto">
 <h2 id="weiterlesen" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -0.02em">Das könnte Sie auch interessieren</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; margin-top: 28px">
-<a href="BlogOtizmDe.dc.html" style="display: flex; flex-direction: column; gap: 14px; min-height: 240px; box-sizing: border-box; padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: #FFFFFF; border: 1px solid #B7C6BF; color: #12312B; text-decoration: none">
-<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #D6E2DB; font-size: 13px; font-weight: 600">Autismus</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.3; letter-spacing: -0.01em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden" title="Frühe Anzeichen von Autismus: Worauf Eltern achten sollten">Frühe Anzeichen von Autismus: Worauf Eltern achten sollten</h3>
-<p style="margin: 0; font-size: 16px; color: #3E5650; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden">Was sind die ersten Anzeichen von Autismus, worauf können Sie in welchem Alter achten und welche Schritte können Sie gehen, wenn Sie sich Sorgen machen?</p>
-<span style="margin-top: auto; font-size: 15px; font-weight: 600">Beitrag lesen →</span>
+<div class="rel-grid">
+<a href="BlogOtizmDe.dc.html" style="display: flex; flex-direction: column;">
+<span class="rel-chip">Autismus</span>
+<h3 title="Frühe Anzeichen von Autismus: Worauf Eltern achten sollten">Frühe Anzeichen von Autismus: Worauf Eltern achten sollten</h3>
+<p>Was sind die ersten Anzeichen von Autismus, worauf können Sie in welchem Alter achten und welche Schritte können Sie gehen, wenn Sie sich Sorgen machen?</p>
+<span class="rel-more">Beitrag lesen →</span>
 </a>
 <a href="BlogYaziDe.dc.html" style="display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: #FFFFFF; border: 1px solid #B7C6BF; color: #12312B; text-decoration: none">
 <span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #D6E2DB; font-size: 13px; font-weight: 600">Online-Förderung</span>
