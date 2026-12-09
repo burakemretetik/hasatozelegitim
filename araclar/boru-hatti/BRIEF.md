@@ -26,11 +26,11 @@ Bu notu baştan sona oku. Hem yazar hem kontrol ajanları için geçerlidir.
 - Tıbbi konularda (ilaç, takviye, diyet, uyku ilacı, kabızlık vb.) hekime yönlendirme; yazı tanı koymaz, ilaç/doz önermez.
 
 ## İskelet (her yazı)
-Giriş (kime ve ne için; **"Her bölümün başındaki Kısaca kutusu…" açıklama paragrafı YOK**, kullanıcı kararı 8 Aralık) · 7–10 bölüm, her birinin başında "Kısaca" · bir yerde Türkiye'de ve Almanya'da ne yapılır/kime başvurulur · son bölüm "Ne zaman bir uzmana danışmalı?" benzeri · kapanışta ön görüşme cümlesi ("…sorularınızı ön görüşmede birlikte konuşabiliriz.") · kaynaklar. Uzunluk: örnekteki gibi ~1.700–2.200 kelime; okuma süresi = kelime/210, yukarı yuvarla.
+**Hedef kitle** (plan onayında belirlenir: yaş aralığı, konuşan/konuşmayan, Türkiye/Almanya; yazı bu kitleye yazılır, her ailenin her durumu kapsanmaz) · Giriş (kime ve ne için; **"Her bölümün başındaki Kısaca kutusu…" açıklama paragrafı YOK**, kullanıcı kararı 8 Aralık) · 7–10 bölüm, her birinin başında "Kısaca" · bir yerde Türkiye'de ve Almanya'da ne yapılır/kime başvurulur · son bölüm "Ne zaman bir uzmana danışmalı?" benzeri · kapanışta ön görüşme cümlesi ("…sorularınızı ön görüşmede birlikte konuşabiliriz.") · kaynaklar. Uzunluk: örnekteki gibi ~1.700–2.200 kelime; okuma süresi = kelime/210, yukarı yuvarla (validate.py hesaplar ve uyarır).
 
 ## Kaynaklar
 - Raising Children sayfaları (https://raisingchildren.net.au/autism/ + tablodaki yollar) zemin; asıl dayanak derlemeler, meta-analizler, büyük çalışmalar, resmî kurumlar (AAP, NICE, DSÖ; Almanya: gesund.bund.de, AWMF, BZgA/BIÖG, Kindergesundheit-info.de, Länder; Türkiye: MEB, MEB ÖERM, RAM, Sağlık Bakanlığı, Aile ve Sosyal Hizmetler Bakanlığı).
-- **Her kaynak, yazının yayın tarihinden ÖNCE yayımlanmış olmalı** (tarihler aşağıdaki tabloda).
+- Kaynaklar güncel olmalı. Yazının sitede gösterilen yayın tarihi kaynak seçimini sınırlamaz (9 Aralık 2026 kararı; önceki "kaynak yayın tarihinden önce" kuralı kaldırıldı).
 - Her sayı, oran, yaş ve ülke bilgisi açtığın (WebFetch) bir kaynağa dayanmalı. Doğrulayamadığın bilgiyi yazma. Uydurma kaynak, uydurma sayı kesinlikle yok.
 - curl/wget çalışmaz; WebSearch ve WebFetch kullan. raisingchildren kategori sayfaları açılmayabilir; makale adresleri açılır.
 

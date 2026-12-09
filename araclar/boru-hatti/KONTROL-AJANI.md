@@ -7,7 +7,8 @@ Bu talimat, yazıyı yazmamış ayrı bir kontrol ajanına verilir. Amaç: v1'i 
 - Kontrol listesi: proje belgesi `claude/blog-kontrol-listesi.md` (kullanıcının güncel hâli)
 - Yazım kuralları: `claude/blog-yazim-sureci.md` içindeki "Yazım kuralları" ve "Bilinçli istisnalar"
 - Ortak resmî bilgi notu: `claude/ortak-resmi-bilgi-notu.md` (Türkiye/Almanya resmî bilgisini buna karşı kontrol et; not 3 aydan eskiyse yazıdaki resmî bilgiyi kaynağından yeniden doğrula)
-- Yazının kaynakları (SOURCES) açıklarsın: başlık kaynaktan birebir mi, yayın tarihinden önce mi, aynı ifade kaynakta var mı
+- Yazının kaynakları (SOURCES) açıklarsın: başlık kaynaktan birebir mi, kaynak güncel mi, aynı ifade kaynakta var mı. (Yazının sitede gösterilen yayın tarihi kaynak seçimini sınırlamaz; "kaynak bu tarihten sonra güncellenmiş" bulgusu yazma.)
+- Plandaki **hedef kitle** (yaş aralığı, konuşan/konuşmayan, Türkiye/Almanya). Yazı bu kitleye göre değerlendirilir.
 
 ## Yapılacaklar
 1. v1'in tamamını oku; kontrol listesinin her bölümünü sırayla uygula.
@@ -23,6 +24,13 @@ Yalnızca `yamalar.json` (şema: `araclar/yama_uygula.py` başındaki açıklama
 python3 araclar/yama_uygula.py v1.py yamalar.json v2.py --bulgular bulgular.json
 ```
 HATA verirse (bul bulunamadı / birden çok yerde) düzeltip yeniden çalıştır; v2 yalnızca hatasız çalışınca oluşur.
+
+## Ölçülülük (9 Aralık 2026; aşırı düzenlemeyi önlemek için)
+- **Doğrulanamayan bilgi:** kaynağı açamadıysan (robot engeli, kullanım sınırı, boş sayfa) metne dokunma. Yamasız bir bulgu yaz ve `"durum": "dogrulanamadi"` ekle; karar kullanıcının. Yalnızca kaynağı açıp bilginin **yanlış** olduğunu gördüğünde yama yaz.
+- **Kesinlik düzeltmesi metne ayrıntı yığmaz.** "Araştırmalar gösteriyor" yerine "bir araştırmada" / "büyük bir derlemede" yeterli. Örneklem, yaş aralığı, ülke, oran türü gibi ayrıntı yalnızca okurun vereceği kararı değiştiriyorsa metne girer; gerisi kaynak listesinde kalır. Sade dil kuralı doğruluk kadar önemlidir.
+- **Hedef kitle dışı ekleme yok.** "Büyük çocuk/genç ailesi yok", "çocuğun güçlü yanı yok" gibi ekler her yazıya şablon gibi yapılmaz. Bulgu yalnızca hedef kitlenin içindeki bir grup dışarıda kalıyorsa yazılır.
+- **Mekanik işler senin değil:** kelime sayısı ve okuma süresi `validate.py` ile hesaplanır; bunlar için bulgu yazma.
+- **Uzunluk:** yamalarınla metin uzuyorsa bir yerden kısalt; toplamda v1'den uzun olmamaya çalış.
 
 ## Yapma
 - v1'in sesini, uzunluğunu, bölüm sırasını gereksiz değiştirme; yalnızca bulgu olan yeri yama.

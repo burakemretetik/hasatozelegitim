@@ -21,6 +21,8 @@ Kurallar (bozulursa araç HATA verir, v2 yazılmaz):
   - Yamalar sırayla uygulanır; bir yama öncekinin çıktısına dayanabilir.
   - "degistir" boş olabilir (silme). Birden çok yer aynı metni içeriyorsa "bul"u bağlamla uzat.
   - Bulgusu olup yaması olmayan kayıt serbest (ör. "değişiklik gerekmedi" notu): yalnızca rapora girer.
+  - Ajan bir bilgiyi kaynağı açamadığı için doğrulayamadıysa metne dokunmaz: yamasız bulgu yazar ve
+    "durum": "dogrulanamadi" ekler. Araç bunları ayrıca listeler; karar kullanıcıya bırakılır.
 
 Çıktı: v2.py (yamalı modül) ve --bulgular verilirse karşılaştırma sayfasının beklediği
 bulgular.json (bolum, yer, sorun, degisiklik).
@@ -54,9 +56,13 @@ def main(argv):
     compile(metin, str(v2p), "exec")  # söz dizimi bozulmamış olmalı
     v2p.write_text(metin, encoding="utf-8")
     if bp:
-        bp.write_text(json.dumps([{k: b.get(k, "") for k in ("bolum", "yer", "sorun", "degisiklik")} for b in veri["bulgular"]],
+        bp.write_text(json.dumps([{k: b.get(k, "") for k in ("bolum", "yer", "sorun", "degisiklik", "durum")} for b in veri["bulgular"]],
                                  ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(veri['bulgular'])} bulgu, {n_yama} yama uygulandı → {v2p}")
+    acik = [b for b in veri["bulgular"] if b.get("durum") == "dogrulanamadi"]
+    if acik:
+        print(f"DOĞRULANAMADI ({len(acik)}) — metne dokunulmadı, kullanıcı karar verir:")
+        for b in acik: print(f" - {b.get('yer','?')}: {b.get('sorun','')[:160]}")
     return 0
 
 

@@ -21,4 +21,9 @@ for f in sys.argv[1:]:
             elif DATES[a]>=date and a!=art: bad.append(href+" (sonraki tarih)")
             if (lang=="de")!=href.replace(".dc.html","").endswith("De"): bad.append(href+" (dil)")
         rel=[r[0] for r in m.RELATED]
-        print(f"{f:12} {lang} {w:5}w byline={m.BYLINE[1]!r} ban={bans} badlinks={bad} rel={rel}")
+        # okuma süresi ve uzunluk: kontrol ajanının değil bu betiğin işi
+        dk=math.ceil(w/210); yazan=re.search(r"(\d+)\s*(dk|Min)",m.BYLINE[1])
+        uyar=[]
+        if not yazan or int(yazan.group(1))!=dk: uyar.append(f"okuma süresi {dk} olmalı (kelime {w}/210)")
+        if lang=="tr" and w>2400: uyar.append(f"uzunluk {w} kelime (> 2.400, kullanıcıya sor)")
+        print(f"{f:12} {lang} {w:5}w byline={m.BYLINE[1]!r} ban={bans} badlinks={bad} rel={rel}" + (" UYARI: "+"; ".join(uyar) if uyar else ""))
