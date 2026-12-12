@@ -9,8 +9,6 @@ Yedek ve kalıcı kopya. Çalışma dizini `/home/claude/work` (oturum başında
 | `integrate.py` | Yeni yazıyı siteye ekler (artboard, build_site kayıtları, canvas) |
 | `validate.py` | Yazı modülünü şemaya göre doğrular |
 | `karslib.py`, `kars_erken.py` | v1/v2 yan yana karşılaştırma sayfası |
-| `KONTROL-AJANI.md` | Kontrol ajanı talimatı (bulgu + yama; `araclar/yama_uygula.py`) |
-| `BRIEF.md` | Yazar ajan bilgi notu (toplu gece üretimi için yazıldı; tek tek yazımda kısaltılmadı, kullanıcı kararı 9 Aralık) |
 | `ornek/` | Örnek yazı ("Konuşmayan çocuk") ve v1/v2 örneği |
 
 Üst klasördeki araçlar: `build_site.py` (derleme), `ortak_css.py` + `ortak/yazi.css` (ortak tasarım), `kontrol_site.py` (derleme sonrası kontrol), `yama_uygula.py` (v2 üretimi).
