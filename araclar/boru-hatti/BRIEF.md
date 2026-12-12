@@ -15,18 +15,16 @@ Bu notu baştan sona oku. Hem yazar hem kontrol ajanları için geçerlidir.
 - TDK yazımı: "hâlinde", "hâline"; Türkçe tırnak “ ”; Almanca „ “.
 
 ## Yazım kuralları (önceki kontrollerin tekrar tekrar yakaladıkları; v1 bunlara baştan uymalı)
-- Tek çalışmadan genelleme yok; sayının hangi çalışmadan geldiği yazılır, "Kısaca" kutularında da.
-- Araştırmalar sade anlatılır: çalışma başına kısa madde + bir sınırlılık cümlesi ("gerçekçi olmak gerekiyor").
-- Raising Children'ın yapısı/sırası izlenmez; ipuçları Türk ailesinin gündelik hayatından özgün örneklerle (kahvaltı, bayram, misafirlik, babaanne-dede, Türkiye–Almanya arası hayat, yaz tatilinde Türkiye'ye gidiş vb.).
+- Tek çalışmadan genelleme yok.
+- Raising Children'ın yapısı/sırası izlenmez; ipuçları Türk ailesinin gündelik hayatından özgün örneklerle (kahvaltı, bayram, misafirlik, babaanne-dede vb.).
 - Olumsuz fikri okura yazı getirmesin ("umudun bittiği anlamına gelmez" gibi cümleler yok).
 - "Yapılmaması gerekenler" suçlamasın: "bunları yaptıysanız kendinizi suçlamayın" + her maddede "bunun yerine".
 - Zor konularda ebeveynin duygusuna bir iki cümleyle yer verilir.
-- Almanya'daki aile her yazıda düşünülür: kurumlar (Kinderarzt, SPZ, Frühförderstelle, Kita, Jugendamt, Krankenkasse vb.), dil (seans/kurum Almanca, ev Türkçe).
 - Kaynakta ne yazıyorsa o kadar kesin: "gösteriyor" ≠ "ilk bulgular var"; kaynaksız açıklamalar "olası açıklamalar".
 - Tıbbi konularda (ilaç, takviye, diyet, uyku ilacı, kabızlık vb.) hekime yönlendirme; yazı tanı koymaz, ilaç/doz önermez.
 
 ## İskelet (her yazı)
-**Hedef kitle** (plan onayında belirlenir: yaş aralığı, konuşan/konuşmayan, Türkiye/Almanya; yazı bu kitleye yazılır, her ailenin her durumu kapsanmaz) · Giriş (kime ve ne için; **"Her bölümün başındaki Kısaca kutusu…" açıklama paragrafı YOK**, kullanıcı kararı 8 Aralık) · 7–10 bölüm, her birinin başında "Kısaca" · bir yerde Türkiye'de ve Almanya'da ne yapılır/kime başvurulur · son bölüm "Ne zaman bir uzmana danışmalı?" benzeri · kapanışta ön görüşme cümlesi ("…sorularınızı ön görüşmede birlikte konuşabiliriz.") · kaynaklar. Uzunluk: örnekteki gibi ~1.700–2.200 kelime; okuma süresi = kelime/210, yukarı yuvarla (validate.py hesaplar ve uyarır).
+**Hedef kitle** (plan onayında belirlenir: yaş aralığı, konuşan/konuşmayan, Türkiye/Almanya; yazı bu kitleye yazılır, her ailenin her durumu kapsanmaz) · Giriş (kime ve ne için; **"Her bölümün başındaki Kısaca kutusu…" açıklama paragrafı YOK**, kullanıcı kararı 8 Aralık) · 7–10 bölüm, her birinin başında "Kısaca" · son bölüm "Ne zaman bir uzmana danışmalı?" benzeri · kapanışta ön görüşme cümlesi ("…sorularınızı ön görüşmede birlikte konuşabiliriz.") · kaynaklar. Uzunluk: örnekteki gibi ~1.700–2.200 kelime; okuma süresi = kelime/210, yukarı yuvarla (validate.py hesaplar ve uyarır).
 
 ## Kaynaklar
 - Raising Children sayfaları (https://raisingchildren.net.au/autism/ + tablodaki yollar) zemin; asıl dayanak derlemeler, meta-analizler, büyük çalışmalar, resmî kurumlar (AAP, NICE, DSÖ; Almanya: gesund.bund.de, AWMF, BZgA/BIÖG, Kindergesundheit-info.de, Länder; Türkiye: MEB, MEB ÖERM, RAM, Sağlık Bakanlığı, Aile ve Sosyal Hizmetler Bakanlığı).
