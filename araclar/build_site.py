@@ -192,6 +192,8 @@ REAL_TITLES = {
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
+    "Otizm nedir? Ailelerin bilmesi gerekenler": "BlogRehber.dc.html",
+    "Was ist Autismus? Was Eltern wissen sollten": "BlogRehberDe.dc.html",
     "Otizm ve beslenme: Bağırsak, besinler ve çocuğunuzun iyi hissetmesi": "BlogBeslenme.dc.html",
     "Autismus und Ernährung: Darm, Lebensmittel und das Wohlbefinden Ihres Kindes": "BlogBeslenmeDe.dc.html",
     "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?": "BlogErkenEgitim.dc.html",
@@ -267,7 +269,6 @@ POSTS = {
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
-            ("Günlük yaşam", "Otizm ve beslenme: Bağırsak, besinler ve çocuğunuzun iyi hissetmesi", "Bağırsak ile beyin nasıl haberleşir, hangi besinler sorun çıkarabilir, hangileri destekleyici olabilir ve özel diyetler ile takviyeler hakkında neler biliniyor?"),
             ("Eğitim ve okul", "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?", "Erken başlamak neden önemli, araştırmalar ne söylüyor ve çocuğunuz için bir eğitim desteği seçerken hangi soruları sormalısınız?"),
             ("Eğitim ve okul", "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion", "Otizmli çocuğunuz anaokuluna, Kita'ya ya da okula mı başlıyor? Türkiye'de ve Almanya'da hangi haklar var, kime başvurulur ve çocuğunuzu ilk güne nasıl hazırlayabilirsiniz?"),
             ("Otizmi anlamak", "“Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?", "Kök hücre, oksijen kabini, özel diyetler, “arındırma” ürünleri: Araştırmalar ve resmî sağlık kurumları bu yöntemler hakkında ne söylüyor, kanıta dayalı destek neye benzer?"),
@@ -282,6 +283,7 @@ POSTS = {
             ("İletişim ve dil", "Konuşmayan çocuk: Otizmde dil gelişimi ve alternatif iletişim", "Konuşmayan ya da çok az konuşan otizmli çocuklar nasıl iletişim kurar, konuşma ne zaman gelir ve evde neler yapabilirsiniz?"),
             ("Otizmi anlamak", "Ekran otizme neden olur mu?", "Araştırmalar ne söylüyor, “sanal otizm” ne demek ve evde ekranla ilgili neler yapabilirsiniz?"),
             ("Otizmi anlamak", "Otizmde erken belirtiler: Ailelerin dikkat etmesi gerekenler", "Otizmin ilk işaretleri neler, yaşa göre nelere bakmalı ve endişelendiğinizde Türkiye'de ve Almanya'da hangi adımları atabilirsiniz?"),
+            ("Otizmi anlamak", "Otizm nedir? Ailelerin bilmesi gerekenler", "Otizmin ne olduğu, spektrum, iletişim, tekrarlayıcı davranışlar, duyusal farklılıklar, nedenler ve tanı: aileler için temel bilgiler tek sayfada."),
         ],
     },
     "de": {
@@ -290,7 +292,6 @@ POSTS = {
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
-            ("Alltag", "Autismus und Ernährung: Darm, Lebensmittel und das Wohlbefinden Ihres Kindes", "Wie kommunizieren Darm und Gehirn, welche Lebensmittel können Probleme machen, welche können unterstützen, und was weiß man über Spezialdiäten und Nahrungsergänzungsmittel?"),
             ("Förderung & Schule", "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden", "Warum ist ein früher Beginn wichtig, was sagt die Forschung und welche Fragen sollten Sie stellen, wenn Sie eine Förderung für Ihr Kind auswählen?"),
             ("Förderung & Schule", "Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei", "Ihr autistisches Kind kommt in die Kita, den Kindergarten oder die Schule? Welche Rechte gibt es in Deutschland und in der Türkei, wo stellen Sie Anträge und wie bereiten Sie Ihr Kind auf den ersten Tag vor?"),
             ("Autismus verstehen", "„Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind", "Stammzellen, Sauerstoffkammer, Spezialdiäten, „Entgiftungs“-Produkte: Was sagen Forschung und offizielle Gesundheitsstellen zu diesen Verfahren, und wie sieht wissenschaftlich belegte Förderung aus?"),
@@ -305,6 +306,7 @@ POSTS = {
             ("Kommunikation & Sprache", "Wenn das Kind nicht spricht: Sprachentwicklung bei Autismus und Unterstützte Kommunikation", "Wie kommunizieren autistische Kinder, die nicht oder kaum sprechen, wann kommt die Sprache und was können Sie zu Hause tun?"),
             ("Autismus verstehen", "Verursachen Bildschirme Autismus?", "Was die Forschung sagt, was hinter „virtuellem Autismus“ steckt und was Sie zu Hause tun können."),
             ("Autismus verstehen", "Frühe Anzeichen von Autismus: Worauf Eltern achten sollten", "Was sind die ersten Anzeichen von Autismus, worauf können Sie in welchem Alter achten und welche Schritte können Sie gehen, wenn Sie sich Sorgen machen?"),
+            ("Autismus verstehen", "Was ist Autismus? Was Eltern wissen sollten", "Was Autismus ist, das Spektrum, Kommunikation, wiederholende Verhaltensweisen, Wahrnehmung, Ursachen und Diagnose: die Grundlagen für Eltern auf einer Seite."),
         ],
     },
 }
@@ -347,7 +349,7 @@ def build_blog_list(content, lang):
         buttons.append(f'<button type="button" data-filter="{html.escape(c)}" aria-pressed="false" style="{BTN_OFF}">{c}</button>')
 
     published = [p for p in data["posts"] if p[1] in REAL_TITLES]
-    # no "featured" card any more: the guide card sits on top, every post goes into the grid
+    # the featured post card sits on top (Blog.dc.html, data-one-cikan) and is left out of POSTS; the guide is a normal card (12 Dec 2026)
     rest = published
     upcoming = [p for p in data["posts"] if p[1] not in REAL_TITLES]
 
