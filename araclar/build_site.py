@@ -579,6 +579,15 @@ def convert(src_name, out_path, lang, desc):
 
     content = re.sub(r'href="([A-Za-z]+\.dc\.html)(#[^"]*)?"', fix_href, content)
 
+    # Blog posts: links that leave the site open in a new tab, so readers stay on our page
+    if src_name in ARTICLE_DATES:
+        def ext_blank(m):
+            tag = m.group(0)
+            if "target=" in tag or m.group(1).startswith(SITE_URL):
+                return tag
+            return tag[:-1] + ' target="_blank" rel="noopener noreferrer">'
+        content = re.sub(r'<a\b[^>]*?href="(https?://[^"]+)"[^>]*>', ext_blank, content)
+
     leftovers = re.findall(r"\{\{|<sc-|\.dc\.html|DCLogic", content)
     assert not leftovers, f"{src_name}: unconverted markup {set(leftovers)}"
 
