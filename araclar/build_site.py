@@ -30,6 +30,7 @@ PAIRS = {
     "BlogEkran.dc.html": "BlogEkranDe.dc.html",
     "BlogKonusma.dc.html": "BlogKonusmaDe.dc.html",
     "BlogErkenEgitim.dc.html": "BlogErkenEgitimDe.dc.html",
+    "BlogBeslenme.dc.html": "BlogBeslenmeDe.dc.html",
     "BlogOkul.dc.html": "BlogOkulDe.dc.html",
     "BlogMucize.dc.html": "BlogMucizeDe.dc.html",
     "BlogTuvalet.dc.html": "BlogTuvaletDe.dc.html",
@@ -52,6 +53,7 @@ ARTICLE_DATES = {
     "BlogEkran.dc.html": "2026-02-20", "BlogEkranDe.dc.html": "2026-02-20",
     "BlogKonusma.dc.html": "2026-02-25", "BlogKonusmaDe.dc.html": "2026-02-25",
     "BlogErkenEgitim.dc.html": "2026-11-21", "BlogErkenEgitimDe.dc.html": "2026-11-21",
+    "BlogBeslenme.dc.html": "2026-12-12", "BlogBeslenmeDe.dc.html": "2026-12-12",
     "BlogOkul.dc.html": "2026-10-28", "BlogOkulDe.dc.html": "2026-10-28",
     "BlogMucize.dc.html": "2026-10-13", "BlogMucizeDe.dc.html": "2026-10-13",
     "BlogTuvalet.dc.html": "2026-08-17", "BlogTuvaletDe.dc.html": "2026-08-17",
@@ -65,7 +67,7 @@ ARTICLE_DATES = {
 }
 # articles written in the organisation's voice ("biz"), not by a named author
 # every article is published under the organisation's name (user decision, 6 Dec 2026)
-ORG_AUTHORED = {"BlogErkenEgitim.dc.html", "BlogErkenEgitimDe.dc.html", "BlogOkul.dc.html", "BlogOkulDe.dc.html", "BlogMucize.dc.html", "BlogMucizeDe.dc.html", "BlogTuvalet.dc.html", "BlogTuvaletDe.dc.html", "BlogUyku.dc.html", "BlogUykuDe.dc.html", "BlogYeme.dc.html", "BlogYemeDe.dc.html", "BlogAkraba.dc.html", "BlogAkrabaDe.dc.html", "BlogGorsel.dc.html", "BlogGorselDe.dc.html", "BlogOyun.dc.html", "BlogOyunDe.dc.html", "BlogKriz.dc.html", "BlogKrizDe.dc.html", "BlogIkiDilli.dc.html", "BlogIkiDilliDe.dc.html", "BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html", "BlogOtizm.dc.html", "BlogOtizmDe.dc.html", "BlogKonusma.dc.html", "BlogKonusmaDe.dc.html"}
+ORG_AUTHORED = {"BlogBeslenme.dc.html", "BlogBeslenmeDe.dc.html", "BlogErkenEgitim.dc.html", "BlogErkenEgitimDe.dc.html", "BlogOkul.dc.html", "BlogOkulDe.dc.html", "BlogMucize.dc.html", "BlogMucizeDe.dc.html", "BlogTuvalet.dc.html", "BlogTuvaletDe.dc.html", "BlogUyku.dc.html", "BlogUykuDe.dc.html", "BlogYeme.dc.html", "BlogYemeDe.dc.html", "BlogAkraba.dc.html", "BlogAkrabaDe.dc.html", "BlogGorsel.dc.html", "BlogGorselDe.dc.html", "BlogOyun.dc.html", "BlogOyunDe.dc.html", "BlogKriz.dc.html", "BlogKrizDe.dc.html", "BlogIkiDilli.dc.html", "BlogIkiDilliDe.dc.html", "BlogRehber.dc.html", "BlogRehberDe.dc.html", "BlogEkran.dc.html", "BlogEkranDe.dc.html", "BlogOtizm.dc.html", "BlogOtizmDe.dc.html", "BlogKonusma.dc.html", "BlogKonusmaDe.dc.html"}
 HOME_PAGES = {"Main.dc.html", "Deutsch.dc.html"}
 
 # source artboard -> output path, language, description
@@ -140,6 +142,10 @@ PAGES = {
         "Otizmde erken eğitim: neden erken başlamalı, araştırmalar ne söylüyor, kaç saat gerekir, ailenin rolü ve doğru desteği seçerken sorulacak sorular. Türkiye ve Almanya için yol haritası."),
     "BlogErkenEgitimDe.dc.html": ("de/blog/fruehe-foerderung.html", "de",
         "Frühe Förderung bei Autismus: warum früh beginnen, was die Forschung sagt, wie viele Stunden nötig sind, die Rolle der Familie und Fragen für die Auswahl. Wegweiser für Deutschland und die Türkei."),
+    "BlogBeslenme.dc.html": ("blog/otizm-ve-beslenme.html", "tr",
+        "Otizm ve beslenme: bağırsak-beyin bağlantısı, otizmde mide-bağırsak sorunları, sorun çıkarabilecek ve destekleyici besinler, glütensiz-kazeinsiz diyet, probiyotikler ve takviyeler hakkında bilinenler."),
+    "BlogBeslenmeDe.dc.html": ("de/blog/autismus-und-ernaehrung.html", "de",
+        "Autismus und Ernährung: Darm-Hirn-Achse, Magen-Darm-Beschwerden, Lebensmittel, die Probleme machen oder unterstützen können, glutenfreie Diät, Probiotika und Nahrungsergänzungsmittel."),
     "Kunye.dc.html": ("kunye/index.html", "tr", "Hasat Özel Eğitim künye bilgileri."),
     "Gizlilik.dc.html": ("gizlilik/index.html", "tr", "Hasat Özel Eğitim gizlilik ve kişisel verilerin korunması metni (KVKK ve GDPR)."),
     "HanifeTetikDe.dc.html": ("de/team/hanife-tetik/index.html", "de",
@@ -151,6 +157,8 @@ PAGES = {
 # Only these articles exist. Cards for other titles are left out of the home page and
 # the "related" block; on the blog page they are listed under "posts in preparation".
 REAL_TITLES = {
+    "Otizm ve beslenme: Bağırsak, besinler ve çocuğunuzun iyi hissetmesi",
+    "Autismus und Ernährung: Darm, Lebensmittel und das Wohlbefinden Ihres Kindes",
     "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?",
     "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden",
     "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion",
@@ -184,6 +192,8 @@ REAL_TITLES = {
 }
 # artboard of each published article, used for links on the blog list page
 POST_PAGE = {
+    "Otizm ve beslenme: Bağırsak, besinler ve çocuğunuzun iyi hissetmesi": "BlogBeslenme.dc.html",
+    "Autismus und Ernährung: Darm, Lebensmittel und das Wohlbefinden Ihres Kindes": "BlogBeslenmeDe.dc.html",
     "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?": "BlogErkenEgitim.dc.html",
     "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden": "BlogErkenEgitimDe.dc.html",
     "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion": "BlogOkul.dc.html",
@@ -257,6 +267,7 @@ POSTS = {
         "group": "Kategoriye göre filtrele",
         "suffix": ("yazı", "yazı"),
         "posts": [
+            ("Günlük yaşam", "Otizm ve beslenme: Bağırsak, besinler ve çocuğunuzun iyi hissetmesi", "Bağırsak ile beyin nasıl haberleşir, hangi besinler sorun çıkarabilir, hangileri destekleyici olabilir ve özel diyetler ile takviyeler hakkında neler biliniyor?"),
             ("Eğitim ve okul", "Erken eğitim neden önemli? Doğru özel eğitim desteği nasıl seçilir?", "Erken başlamak neden önemli, araştırmalar ne söylüyor ve çocuğunuz için bir eğitim desteği seçerken hangi soruları sormalısınız?"),
             ("Eğitim ve okul", "Anaokuluna ve okula başlamak: Türkiye'de kaynaştırma ve BEP, Almanya'da Kita ve Inklusion", "Otizmli çocuğunuz anaokuluna, Kita'ya ya da okula mı başlıyor? Türkiye'de ve Almanya'da hangi haklar var, kime başvurulur ve çocuğunuzu ilk güne nasıl hazırlayabilirsiniz?"),
             ("Otizmi anlamak", "“Mucize tedavi” vaatleri: Hangi yöntem kanıta dayalı?", "Kök hücre, oksijen kabini, özel diyetler, “arındırma” ürünleri: Araştırmalar ve resmî sağlık kurumları bu yöntemler hakkında ne söylüyor, kanıta dayalı destek neye benzer?"),
@@ -279,6 +290,7 @@ POSTS = {
         "group": "Nach Kategorie filtern",
         "suffix": ("Beitrag", "Beiträge"),
         "posts": [
+            ("Alltag", "Autismus und Ernährung: Darm, Lebensmittel und das Wohlbefinden Ihres Kindes", "Wie kommunizieren Darm und Gehirn, welche Lebensmittel können Probleme machen, welche können unterstützen, und was weiß man über Spezialdiäten und Nahrungsergänzungsmittel?"),
             ("Förderung & Schule", "Warum frühe Förderung wichtig ist – und wie Sie die passende Unterstützung finden", "Warum ist ein früher Beginn wichtig, was sagt die Forschung und welche Fragen sollten Sie stellen, wenn Sie eine Förderung für Ihr Kind auswählen?"),
             ("Förderung & Schule", "Kita- und Schulstart: Inklusion in Deutschland, Kaynaştırma und BEP in der Türkei", "Ihr autistisches Kind kommt in die Kita, den Kindergarten oder die Schule? Welche Rechte gibt es in Deutschland und in der Türkei, wo stellen Sie Anträge und wie bereiten Sie Ihr Kind auf den ersten Tag vor?"),
             ("Autismus verstehen", "„Wunderheilung“ bei Autismus? Welche Ansätze wissenschaftlich belegt sind", "Stammzellen, Sauerstoffkammer, Spezialdiäten, „Entgiftungs“-Produkte: Was sagen Forschung und offizielle Gesundheitsstellen zu diesen Verfahren, und wie sieht wissenschaftlich belegte Förderung aus?"),
