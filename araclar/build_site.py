@@ -15,7 +15,7 @@ ACCENT = "#E8A33D"
 # The custom domain is prepared but not active yet. When the DNS records are in place
 # (see README), set CUSTOM_DOMAIN = "hasatozelegitim.com" and rebuild: canonical URLs,
 # hreflang links, sitemap and share images then use the domain and a CNAME file is written.
-CUSTOM_DOMAIN = None
+CUSTOM_DOMAIN = "hasatozelegitim.com"
 DEFAULT_URL = "https://burakemretetik.github.io/hasatozelegitim/"
 SITE_URL = f"https://{CUSTOM_DOMAIN}/" if CUSTOM_DOMAIN else DEFAULT_URL
 LASTMOD = "2026-12-06"
